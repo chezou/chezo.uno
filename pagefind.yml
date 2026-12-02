@@ -1,0 +1,8 @@
+# Pagefind builds one index per <html lang> and the search modal only queries
+# the index matching the current page's lang. Since layouts/baseof.html labels
+# /post as ja, /blog as en and everything else as en-us, searching from the
+# home page (en-us) never saw the Japanese posts, and vice versa.
+# Forcing a single language merges every page into one index so search covers
+# the whole site from any page. ja is used because most content is Japanese;
+# its segmentation still indexes English words.
+force_language: ja
