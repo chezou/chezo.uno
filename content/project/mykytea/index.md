@@ -8,21 +8,9 @@ tags:
 categories:
   - nlp
 date: 2017-12-01T18:45:52+09:00
-links:
-  - type: site
-    url: https://github.com/chezou/Mykytea-python
-  - type: code
-    name: Code (Python)
-    url: https://github.com/chezou/Mykytea-python
-  - type: code
-    name: Code (Ruby)
-    url: https://github.com/chezou/Mykytea-ruby
-image:
-  caption: ""
-  focal_point: ""
-  preview_only: false
 featured: true
 ---
 
+{{< button href="https://github.com/chezou/Mykytea-python" target="_blank" rel="noopener" >}}Website{{< /button >}} {{< button href="https://github.com/chezou/Mykytea-python" target="_blank" rel="noopener" >}}Code (Python){{< /button >}} {{< button href="https://github.com/chezou/Mykytea-ruby" target="_blank" rel="noopener" >}}Code (Ruby){{< /button >}}
 
 Python/Ruby wrapper for KyTea.

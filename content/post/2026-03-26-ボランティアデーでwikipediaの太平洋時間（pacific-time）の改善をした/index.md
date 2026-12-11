@@ -12,16 +12,11 @@ tags:
   - volunteer
 draft: false
 featured: false
-image:
-  placement: null
-  caption: ''
-  focal_point: ''
-  preview_only: true
-  filename: 1280px-2026_Canada_time_zone_map.svg.png
 recommendations:
   - /post/2021-12-18-8-months-after-relocating-vancouver/
   - /post/2022-11-13-canada-good thing-bad things/
   - /post/2023-01-27-timeline for canadian pr/
+showHero: false
 ---
 
 会社のボランティアデーというのがあるので、何がいいかなと思って色々とClaudeと話したところ、Wikipediaの[カナダ時間](https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%8A%E3%83%80%E6%99%82%E9%96%93)にBC州のタイムゾーンが「太平洋時間」に変わるという発表を受け編集したのを思い出したので、それ関連の改善をした。
@@ -52,7 +47,7 @@ Wikipediaの存在しないページを翻訳するのは今回初めてだっ�
 
 Talkをみると、UTC-7は山岳部標準時と呼ぶべきである派閥がPacific TimeはUTC-7なのでMSTの下に入れようとしている。類似例としてサスカチュワン州は通年UTC-6なので[中部標準時(CST)の下に区分されている](https://en.wikipedia.org/wiki/Time_in_Canada#Central_Time_Zone)。
 
-![カナダのタイムゾーン](1280px-2026_Canada_time_zone_map.svg.png "カナダのタイムゾーン")
+![カナダのタイムゾーン](feature.png "カナダのタイムゾーン")
 
 <a href="//commons.wikimedia.org/w/index.php?title=User:Mappify&amp;action=edit&amp;redlink=1" class="new" title="User:Mappify (page does not exist)">Mappify</a> - <span class="int-own-work" lang="ja">投稿者自身による著作物</span>, <a href="https://creativecommons.org/licenses/by-sa/4.0" title="Creative Commons Attribution-Share Alike 4.0">CC 表示-継承 4.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=185512650">リンク</a>による
 

@@ -8,12 +8,7 @@ categories:
 date: 2019-12-04 07:24:00-08:00
 draft: false
 featured: false
-image:
-  caption: ''
-  focal_point: ''
-  preview_only: false
 lastmod: 2019-12-04 07:24:00-08:00
-projects: []
 subtitle: ''
 summary: ML in productionの課題について話しました
 tags:

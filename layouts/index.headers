@@ -1,0 +1,14 @@
+{{- /* Cloudflare Pages _headers. Hugo Blox's template joined "/*" and the
+       first header onto one line, which made the whole /* rule invalid; each
+       header is now on its own indented line. The pages.dev rule comes from
+       the old content/_headers file, which Hugo never published. */ -}}
+/*
+  X-XSS-Protection: 1; mode=block
+  X-Content-Type-Options: nosniff
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=()
+/index.xml
+  Content-Type: application/rss+xml
+https://chezo-uno.pages.dev/*
+  X-Robots-Tag: noindex

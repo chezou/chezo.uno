@@ -3,10 +3,6 @@ title: 2025年を振り返って
 date: 2025-12-20 21:30:00-08:00
 draft: false
 featured: false
-image:
-  preview_only: false
-  filename: featured.jpg
-  focul_point: Smart
 tags:
   - review
 keywords:
@@ -40,7 +36,7 @@ recommendations:
 
 [https://www.parcomega.ca/](https://www.parcomega.ca/)
 
-![](featured.jpg)
+![](feature.jpg)
 
 今年は完全にスノーボードに転向をして黙々と練習をしている。まだまだ初心者コースもまともに滑れないけど、来年こそは中級コースが滑れるようになりたい。
 

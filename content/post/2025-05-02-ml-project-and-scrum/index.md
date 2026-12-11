@@ -12,11 +12,6 @@ date: 2025-05-02 13:43:50-07:00
 lastmod: 2025-05-02 13:43:50-07:00
 featured: false
 draft: false
-image:
-  caption: ''
-  focal_point: ''
-  preview_only: false
-projects: []
 keywords:
   - タスク
   - スクラム

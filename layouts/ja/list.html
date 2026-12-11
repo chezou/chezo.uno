@@ -1,0 +1,7 @@
+{{- /* Japanese landing page ( /ja/ ). Same structure as layouts/index.html,
+     with the profile from content/ja/_index.md and the latest Japanese posts
+     (/post). This is a plain section page, not a Hugo translation: the site
+     stays a single Hugo language because posts are not translation pairs. */ -}}
+{{ define "main" }}
+  {{ partial "home/landing.html" (dict "page" . "lang" "ja" "section" "post") }}
+{{ end }}

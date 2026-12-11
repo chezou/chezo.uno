@@ -4,8 +4,6 @@ date: 2026-03-07 20:36:31-08:00
 lastmod: 2026-03-08 05:55:37-0700
 draft: false
 featured: true
-image:
-  preview_only: false
 tags:
   - staff engineer
 recommendations:

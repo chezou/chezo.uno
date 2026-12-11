@@ -12,18 +12,11 @@ tags:
 aliases: []
 draft: false
 featured: false
-image:
-  filename: pasted-image-1785900995846.png
-  alt_text: ''
-  caption: ''
-  focal_point: ''
-  placement: null
-  preview_only: true
-cover: null
 recommendations:
   - /post/2026-08-05-ブログの推薦用軽量embedding-modelをbekkoに変えた/
   - /post/2022-01-25-hugo-content-based-recommendation/
   - /post/2022-01-14-prelims-recommend-hugo/
+showHero: false
 ---
 
 このサイトでは、 [prelims-cli を使って関連記事を自前でレコメンド](https://chezo.uno/post/2022-01-25-hugo-content-based-recommendation/)している。prelims-cliはfrontmatterに色々と情報を付加できる[prelims](https://github.com/takuti/prelims/)をCLIで動くようにしたものである。
@@ -49,7 +42,7 @@ ruri-v3とgraniteが軽量だが性能が良いと言うので試してみたら
 - そんな指標で測ったので、日英両方とも既存モデルに対して大幅な改善は得られなかった（指標の分解能が±5〜7ptで、比べていた差が2pt前後とおよそ誤差レベル）
 - むしろ、レコメンドに使う文字列長を伸ばしたほうが、英語は改善した（データをみたら英語のほうが文字数が多い記事が多かった）
 
-![記事の文字数頻度分布](pasted-image-1785900995846.png "記事の文字数頻度分布")
+![記事の文字数頻度分布](feature.png "記事の文字数頻度分布")
 
 定性的にいくつか見比べても悪くはない感じではあったのだが、好みとしても既存モデルの傾向の方が良かったのもある。
 

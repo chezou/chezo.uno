@@ -5,11 +5,6 @@ aliases:
   - /post/2020-02-10-jupyter-notebook-labsをmlのとのフェースて使うのか/
 date: '2020-02-09 22:34:01-08:00'
 draft: false
-featured:
-  caption: 'Image credit: [**Unsplash**](https://unsplash.com/photos/5fNmWej4tAA)'
-  filename: featured.jpg
-  focal_point: Center
-  placement: 1
 summary: ''
 title: Jupyter Notebook/LabsをMLのどのフェーズで使うのか？
 keywords:
@@ -27,6 +22,7 @@ recommendations:
   - /post/2018-10-25_risecamp------ee65c2ef0c9e/
   - /post/2017-08-26_python------------------dc8d8f2fe989/
   - /post/2020-11-10-mlse-conference/
+featureimagecaption: 'Image credit: [**Unsplash**](https://unsplash.com/photos/5fNmWej4tAA)'
 ---
 
 機械学習ではよく使われるJupyter Notebookですが、これを使ってプロダクションで動くコードを書くのは非常に難しいなと思い、皆どのように使っているのかを知りたくてアンケートをとってみました。

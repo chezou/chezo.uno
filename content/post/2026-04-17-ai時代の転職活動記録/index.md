@@ -11,24 +11,12 @@ tags:
 aliases: []
 draft: false
 featured: false
-image:
-  filename: pexels-nataliya-vaitkevich-6120219.jpg
-  alt_text: ''
-  caption: <a href="https://www.pexels.com/ja-jp/photo/6120219/">Photo by Nataliya Vaitkevich on Pexels</a>
-  focal_point: ''
-  placement: null
-  preview_only: true
-cover:
-  image: pexels-nataliya-vaitkevich-6120219.jpg
-  alt_text: <a href="https://www.pexels.com/ja-jp/photo/6120219/">Photo by Nataliya Vaitkevich on Pexels</a>
-  style: gradient
-  height: medium
-  position: null
-  icon: null
 recommendations:
   - /post/2026-03-31-treasure-dataを退職しました/
   - /post/2016-03-30-zhuan-zhi-simasita/
   - /post/2026-03-29-ワークフローテンプレートをskillに埋め込んで、llmの役割を-生成-から-レンダリング-に変えた話/
+featureimagecaption: <a href="https://www.pexels.com/ja-jp/photo/6120219/">Photo by Nataliya Vaitkevich on Pexels</a>
+heroStyle: basic
 ---
 
 > [!TIP]

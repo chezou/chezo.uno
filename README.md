@@ -1,42 +1,37 @@
-# [Academic Kickstart](https://sourcethemes.com/academic/)
+# chezo.uno
 
-**Academic** makes it easy to create a beautiful website for free using Markdown, Jupyter, or RStudio. Customize anything on your site with widgets, themes, and language packs. [Check out the latest demo](https://academic-demo.netlify.com/) of what you'll get in less than 10 minutes, or [view the showcase](https://sourcethemes.com/academic/#expo).
+Personal site and blog of Aki Ariga, built with [Hugo](https://gohugo.io/) and
+the [Blowfish](https://blowfish.page/) theme (imported as a Hugo module).
 
-**Academic Kickstart** provides a minimal template to kickstart your new website.
+## Layout
 
-- [**Get Started**](#install)
-- [View the documentation](https://sourcethemes.com/academic/docs/)
-- [Ask a question](http://discuss.gohugo.io/)
-- [Request a feature or report a bug](https://github.com/gcushen/hugo-academic/issues)
-- Updating? View the [Update Guide](https://sourcethemes.com/academic/docs/update/) and [Release Notes](https://sourcethemes.com/academic/updates/)
-- Support development of Academic:
-  - [Donate a coffee](https://paypal.me/cushen)
-  - [Become a backer on Patreon](https://www.patreon.com/cushen)
-  - [Decorate your laptop or journal with an Academic sticker](https://www.redbubble.com/people/neutreno/works/34387919-academic)
-  - [Wear the T-shirt](https://academic.threadless.com/)
+- `content/blog/` — English posts (`/blog/...`)
+- `content/post/` — Japanese posts (`/post/...`)
+- `content/_index.md` — English landing page `/`, rendered by `layouts/index.html`
+- `content/ja/_index.md` — Japanese landing page `/ja/`, rendered by `layouts/ja/list.html`
+- `content/publication/`, `content/events/`, `content/project/` — books, talks, OSS
+- `static/admin/` — Sveltia CMS
 
-[![Screenshot](https://raw.githubusercontent.com/gcushen/hugo-academic/master/academic.png)](https://github.com/gcushen/hugo-academic/)
+The site is a single Hugo language on purpose: English and Japanese posts are
+not translations of each other. `<html lang>` comes from the `content_lang`
+cascade in `config/_default/hugo.yaml`.
 
-## Install
+## Build
 
-You can choose from one of the following four methods to install:
+Requires Hugo **extended** within Blowfish's supported range (0.158.0–0.165.0
+for Blowfish v2.106.0) and Go (for Hugo modules).
 
-* [**one-click install using your web browser (recommended)**](https://sourcethemes.com/academic/docs/install/#install-with-web-browser)
-* [install on your computer using **Git** with the Command Prompt/Terminal app](https://sourcethemes.com/academic/docs/install/#install-with-git)
-* [install on your computer by downloading the **ZIP files**](https://sourcethemes.com/academic/docs/install/#install-with-zip)
-* [install on your computer with **RStudio**](https://sourcethemes.com/academic/docs/install/#install-with-rstudio)
+```sh
+hugo server            # local preview
+hugo --gc --minify     # production build into public/
+```
 
-Then [personalize your new site](https://sourcethemes.com/academic/docs/get-started/).
+Search is Blowfish's built-in Fuse.js search over `public/index.json`; no
+Pagefind step is needed. `_redirects` and `_headers` for Cloudflare Pages are
+generated from `layouts/index.redirects` and `layouts/index.headers`.
 
-## Ecosystem
+## Front matter
 
-* **[Academic Admin](https://github.com/sourcethemes/academic-admin):** An admin tool to import publications from BibTeX or import assets for an offline site
-* **[Academic Scripts](https://github.com/sourcethemes/academic-scripts):** Scripts to help migrate content to new versions of Academic
-
-## License
-
-Copyright 2017-present [George Cushen](https://georgecushen.com).
-
-Released under the [MIT](https://github.com/sourcethemes/academic-kickstart/blob/master/LICENSE.md) license.
-
-[![Analytics](https://ga-beacon.appspot.com/UA-78646709-2/academic-kickstart/readme?pixel)](https://github.com/igrigorik/ga-beacon)
+Feature images are page-bundle files named `feature.*`, or set with
+`featureimage`. Other keys used by this site: `featureimagecaption`, `alt`,
+`showHero`, `heroStyle`, `subtitle`, `recommendations` (written by prelims-cli).

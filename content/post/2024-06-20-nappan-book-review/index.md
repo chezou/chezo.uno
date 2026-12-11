@@ -11,11 +11,6 @@ date: 2024-06-20 16:46:46-07:00
 lastmod: 2024-06-20 16:46:46-07:00
 featured: false
 draft: false
-image:
-  caption: ''
-  focal_point: ''
-  preview_only: false
-projects: []
 keywords:
   - ビザ
   - カナダ

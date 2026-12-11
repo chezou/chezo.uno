@@ -11,11 +11,6 @@ lastmod: 2021-12-31 16:05:03-08:00
 tags: []
 categories:
   - year review
-projects: []
-image:
-  caption: ''
-  focal_point: ''
-  preview_only: false
 keywords:
   - お金
   - ops

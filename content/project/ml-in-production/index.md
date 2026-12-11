@@ -9,8 +9,6 @@ tags:
 categories:
   - machine learning
 date: 2019-12-01T18:55:30+09:00
-links:
-  - type: site
-    url: https://github.com/chezou/ml_in_production/wiki
 ---
 
+{{< button href="https://github.com/chezou/ml_in_production/wiki" target="_blank" rel="noopener" >}}Website{{< /button >}}

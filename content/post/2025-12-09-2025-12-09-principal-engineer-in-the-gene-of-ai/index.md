@@ -11,11 +11,6 @@ tags:
   - career
 draft: false
 featured: false
-image:
-  placement: null
-  caption: ''
-  focal_point: ''
-  preview_only: false
 keywords:
   - ai
   - コード

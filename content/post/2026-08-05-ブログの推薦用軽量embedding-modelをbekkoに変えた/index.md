@@ -12,18 +12,11 @@ tags:
 aliases: []
 draft: false
 featured: false
-image:
-  filename: pasted-image-1785986620954.png
-  alt_text: ''
-  caption: ''
-  focal_point: ''
-  placement: null
-  preview_only: true
-cover: null
 recommendations:
   - /post/2026-08-04-ブログの推薦用軽量embedding-modelをbekkoに変えようとして、変えれなかった/
   - /post/2015-10-21-tinysegmenterwojuliayi-zhi-sitaramitnoxian-sheng-nizhi-dao-sitemoraetahua/
   - /post/2009-07-23-du-shu-metanomian-dao-natokoro/
+showHero: false
 ---
 
 前回の話はこちらにあるので見てほしい
@@ -56,7 +49,7 @@ Bekko a25mは、タグ・カテゴリのついた記事を推薦しやすいと�
 
 実際のデータをみないといけないと思い、Claudeに比較とアノテーションのためのツールを作ってもらいブラウザで人手評価をした。ツールでは出力結果に（順位を除いた）差異があったものだけを評価するスタイルになっている。Fableはしれっとactive learningの手法を使ってきたのだ。実は一部出力に対する所見はOpus/Fableにも出してもらっていたが、自分でデータを見ることが大事というのを思い出し初心に帰ったのだ。
 
-![アノテーションツール](pasted-image-1785986620954.png "アノテーションツール")
+![アノテーションツール](feature.png "アノテーションツール")
 
 389記事中162記事を評価したところで打ち切ったのだが、それを元に評価をし直したところ、信頼区間の下限まで見ると自信はないが、top 3の指標の差は全部非負であった。
 

@@ -4,7 +4,6 @@ authors:
 date: 2010-01-01 01:01:57-08:00
 draft: false
 featured: false
-projects: []
 subtitle: ''
 summary: ''
 tags: []

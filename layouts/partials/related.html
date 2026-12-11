@@ -1,0 +1,26 @@
+{{/* Related articles.
+
+  Prefer the `recommendations` list that prelims-cli writes into each post's
+  front matter (see .github/workflows/prelims-cli.yml): it is an embedding
+  model's pick and covers both languages. Each entry is the lower-cased
+  source directory path, so it is looked up as a content path — matching it
+  against RelPermalink would drop every page whose directory holds a space or
+  a non-ASCII character. Pages without recommendations fall back to Hugo's
+  taxonomy-based .Related, as the theme does upstream. */}}
+{{ if .Params.showRelatedContent | default (site.Params.article.showRelatedContent | default false) }}
+  {{ $related := slice }}
+  {{ range .Params.recommendations }}
+    {{ with site.GetPage . }}{{ $related = $related | append . }}{{ end }}
+  {{ end }}
+  {{ if not $related }}
+    {{ $related = site.RegularPages.Related . | first (site.Params.article.relatedContentLimit | default 3) }}
+  {{ end }}
+  {{ with $related }}
+    <h2 class="mt-8 text-2xl font-extrabold mb-10">{{ i18n "article.related_articles" | emojify }}</h2>
+    <section class="w-full grid gap-4 sm:grid-cols-2 md:grid-cols-3">
+      {{ range . }}
+        {{ partial "article-link/card-related.html" . }}
+      {{ end }}
+    </section>
+  {{ end }}
+{{ end }}

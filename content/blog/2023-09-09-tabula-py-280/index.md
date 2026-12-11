@@ -10,11 +10,6 @@ date: 2023-09-09 17:13:08-07:00
 lastmod: 2023-09-09 17:13:08-07:00
 featured: false
 draft: false
-image:
-  caption: ''
-  focal_point: ''
-  preview_only: false
-projects: []
 keywords:
   - java_options
   - tabula

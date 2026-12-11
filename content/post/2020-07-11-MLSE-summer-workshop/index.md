@@ -8,10 +8,6 @@ categories:
 date: 2020-07-11 02:00:00-07:00
 draft: false
 featured: false
-image:
-  caption: ''
-  focal_point: ''
-  preview_only: false
 lastmod: 2020-07-11 02:00:00-07:00
 subtitle: ''
 summary: ''

@@ -13,11 +13,6 @@ date: 2022-05-20 23:32:41-07:00
 lastmod: 2022-05-20 23:32:41-07:00
 featured: false
 draft: false
-image:
-  caption: Photo by Marc-Olivier Jodoin on Unsplash
-  focal_point: ''
-  preview_only: false
-projects: []
 keywords:
   - project
   - cli
@@ -33,6 +28,7 @@ recommendations:
   - /blog/2019-11-26_how-to-release-python-package-from-github-actions-d5a1d8edba6e/
   - /blog/2017-08-30_python-basics--package-management-462918458f96/
   - /blog/2020-03-05_py-operator-development-guide-for-python-users/
+featureimagecaption: Photo by Marc-Olivier Jodoin on Unsplash
 ---
 
 

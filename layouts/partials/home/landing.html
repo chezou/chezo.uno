@@ -1,0 +1,121 @@
+{{- /* Shared body of the two landing pages.
+     Params: page (the landing page), lang ("en" | "ja"), section ("blog" | "post").
+
+     Hugo Blox's "Featured Publications" block has no Blowfish equivalent; it
+     is rebuilt here as ordinary cards over the publication section, keeping
+     the `featured: true` filter it used. */ -}}
+{{- $page := .page -}}
+{{- $lang := .lang -}}
+{{- $section := .section -}}
+{{- $ja := eq $lang "ja" -}}
+{{- $p := $page.Params -}}
+{{- $author := site.Params.author -}}
+{{- $recentCount := $p.recent_count | default 6 -}}
+
+<article class="mt-6 flex flex-col items-center text-center">
+  <header class="relative flex flex-col items-center mb-3">
+    {{- with $author.image }}
+      {{- with resources.Get . }}
+        {{- $img := .Fill "288x288 q96" }}
+        <img
+          class="mb-2 h-36 w-36 rounded-full"
+          width="144"
+          height="144"
+          alt="{{ $p.display_name | default $author.name }}"
+          loading="eager"
+          fetchpriority="high"
+          src="{{ $img.RelPermalink }}">
+      {{- end }}
+    {{- end }}
+    <h1 class="text-4xl font-extrabold">{{ $p.display_name | default $author.name }}</h1>
+    {{- with $p.headline | default $author.headline }}
+      <h2 class="text-xl text-neutral-500 dark:text-neutral-400">{{ . | markdownify }}</h2>
+    {{- end }}
+    {{- with $p.affiliation }}
+      <p class="mt-1 text-base text-neutral-600 dark:text-neutral-300">
+        {{- with .url }}<a class="hover:underline" href="{{ . }}" target="_blank" rel="noopener">{{ end -}}
+        {{ .name }}
+        {{- if .url }}</a>{{ end -}}
+      </p>
+    {{- end }}
+    <div class="mt-2 text-2xl">
+      {{ partialCached "author-links.html" $page }}
+    </div>
+  </header>
+</article>
+
+<section class="prose dark:prose-invert max-w-prose mx-auto">
+  {{ $page.Content }}
+
+  {{- if or $p.interests $p.education }}
+    <div class="not-prose grid gap-6 sm:grid-cols-2 mt-6">
+      {{- with $p.interests }}
+        <div>
+          <h3 class="text-lg font-bold mb-2">{{ cond $ja "興味のある分野" "Interests" }}</h3>
+          <ul class="list-disc ps-5 text-neutral-700 dark:text-neutral-300">
+            {{- range . }}<li>{{ . }}</li>{{ end }}
+          </ul>
+        </div>
+      {{- end }}
+      {{- with $p.education }}
+        <div>
+          <h3 class="text-lg font-bold mb-2">{{ cond $ja "学歴" "Education" }}</h3>
+          <ul class="text-neutral-700 dark:text-neutral-300">
+            {{- range . }}
+              <li class="mb-2">
+                <span class="flex items-start gap-2">
+                  <span class="mt-1">{{ partial "icon.html" "graduation-cap" }}</span>
+                  <span>
+                    {{ .degree }}{{ with .year }}, {{ . }}{{ end }}<br>
+                    <span class="text-sm text-neutral-500 dark:text-neutral-400">{{ .institution }}</span>
+                  </span>
+                </span>
+              </li>
+            {{- end }}
+          </ul>
+        </div>
+      {{- end }}
+    </div>
+  {{- end }}
+
+  {{- with $p.cv }}
+    <p class="not-prose mt-6 text-center">
+      <a
+        class="inline-block rounded-md bg-primary-600 px-4 py-2 font-semibold text-neutral-50 hover:bg-primary-500 dark:bg-primary-800 dark:hover:bg-primary-700"
+        href="{{ .url | relURL }}">
+        {{- .text -}}
+      </a>
+    </p>
+  {{- end }}
+</section>
+
+{{- $posts := where site.RegularPages "Section" $section }}
+<section id="{{ cond $ja "posts" "blogs" }}" class="mt-12">
+  <h2 class="text-2xl font-extrabold mb-8">{{ cond $ja "最近の記事" "Recent Posts" }}</h2>
+  <div class="w-full grid gap-4 sm:grid-cols-2 md:grid-cols-3">
+    {{- range first $recentCount $posts }}
+      {{ partial "article-link/card.html" . }}
+    {{- end }}
+  </div>
+  {{- with site.GetPage (printf "/%s" $section) }}
+    <div class="mt-8 flex justify-center">
+      <a
+        class="rounded border border-primary-500 px-4 py-2 font-semibold text-neutral-800 hover:border-transparent hover:bg-primary-500 hover:text-neutral-50 dark:text-neutral-200"
+        href="{{ .RelPermalink }}">
+        {{- cond $ja "記事一覧へ →" "All posts →" -}}
+      </a>
+    </div>
+  {{- end }}
+</section>
+
+{{- $books := where (where site.RegularPages "Section" "publication") "Params.featured" true }}
+{{- with $books }}
+  <section id="publications" class="mt-12 mb-8">
+    <h2 class="text-2xl font-extrabold mb-8">{{ cond $ja "著書" "Featured Publications" }}</h2>
+    <div class="w-full grid gap-4 sm:grid-cols-2 md:grid-cols-3">
+      {{- range . }}
+        {{ partial "article-link/card.html" . }}
+      {{- end }}
+    </div>
+  </section>
+{{- end }}

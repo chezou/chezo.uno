@@ -8,12 +8,7 @@ categories:
 date: 2020-11-10 05:18:19-08:00
 draft: false
 featured: false
-image:
-  caption: ''
-  focal_point: ''
-  preview_only: false
 lastmod: 2020-11-10 05:18:19-08:00
-projects: []
 subtitle: ''
 summary: ''
 tags:

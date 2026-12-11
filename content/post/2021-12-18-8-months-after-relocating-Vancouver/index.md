@@ -6,10 +6,6 @@ categories:
 date: 2021-12-17 07:00:00-08:00
 draft: false
 featured: false
-image:
-  caption: 秋の紅葉
-  focal_point: Top
-  preview_only: false
 lastmod: 2021-12-04 14:50:35-08:00
 subtitle: ''
 summary: ''
@@ -30,6 +26,7 @@ recommendations:
   - /post/2021-12-15-relocated-to-vancouver/
   - /post/2022-11-13-canada-good thing-bad things/
   - /post/2021-12-31-2021-year-review/
+featureimagecaption: 秋の紅葉
 ---
 
 

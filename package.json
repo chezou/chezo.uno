@@ -1,25 +1,12 @@
 {
-  "name": "hugo-blox-academic-cv-starter",
-  "version": "1.0.0",
+  "name": "chezo-uno",
+  "version": "2.0.0",
   "private": true,
   "packageManager": "pnpm@10.14.0",
-  "description": "Academic CV starter template for Hugo Blox with Tailwind CSS v4",
+  "description": "chezo.uno, built with Hugo and the Blowfish theme (Hugo module). No npm dependencies are needed to build; this file is kept so the Cloudflare Pages build keeps working whether or not its build command still calls Pagefind.",
   "scripts": {
     "dev": "hugo server --disableFastRender",
-    "build": "hugo --minify",
-    "postinstall": "ln -sf ../@tailwindcss/cli/dist/index.mjs node_modules/.bin/tailwindcss"
-  },
-  "pnpm": {
-    "overrides": {
-      "tar": ">=7.5.17",
-      "picomatch": ">=2.3.2",
-      "source-map-js": ">=1.2.2",
-      "postcss-selector-parser": ">=7.1.6"
-    }
-  },
-  "dependencies": {
-    "@tailwindcss/cli": "^4.3.5",
-    "@tailwindcss/typography": "^0.5.20",
-    "tailwindcss": "^4.3.5"
+    "build": "hugo --gc --minify",
+    "pagefind": "echo 'Pagefind is no longer used (search is Blowfish built-in, see public/index.json); skipping.'"
   }
 }

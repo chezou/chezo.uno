@@ -11,15 +11,11 @@ tags:
   - blog
 draft: false
 featured: true
-image:
-  filename: pasted-image-1773964049625.png
-  focal_point: Smart
-  preview_only: false
-  alt_text: Warning notification of GitHub issue on Sveltia CMS
 recommendations:
   - /blog/2025-08-24-configured-pages-cms/
   - /blog/2024-02-02-migrated-from-netlify-to-cloudflare-pages/
   - /blog/2022-01-25_hugo-content-based-recommendation/
+alt: Warning notification of GitHub issue on Sveltia CMS
 ---
 
 I [introduced Pages CMS last summer](https://chezo.uno/blog/2025-08-24-configured-pages-cms/), but after encountering several concerns, I migrated to Sveltia CMS.
@@ -58,7 +54,7 @@ The `M↓` button is a lifesaver too. Being able to drop into raw Markdown when 
 
 The attention to detail really shows. While writing this post, a minor GitHub outage hit, and I actually got a warning about it. Impressive for something that runs entirely client-side.
 
-![Warning notification of GitHub issue on Sveltia CMS](pasted-image-1773964049625.png)
+![Warning notification of GitHub issue on Sveltia CMS](feature.png)
 
 Uploading this screenshot straight from the clipboard was seamless as well. In Pages CMS, getting a screenshot into the right folder alongside the content was a real pain, so this one stood out. (This feature [was just released yesterday](https://bsky.app/profile/britegrid.io/post/3mhh36afjcp2i). What a sense of speed!)
 

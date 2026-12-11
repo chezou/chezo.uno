@@ -1,0 +1,8 @@
+{{- /* English landing page ( / ). Profile, latest English posts (/blog) and
+     books. Its Japanese twin is layouts/ja/list.html ( /ja/ ); both render
+     partials/home/landing.html. The profile text is the body of
+     content/_index.md, and the structured bits (role, interests, education)
+     are in its front matter. */ -}}
+{{ define "main" }}
+  {{ partial "home/landing.html" (dict "page" . "lang" "en" "section" "blog") }}
+{{ end }}

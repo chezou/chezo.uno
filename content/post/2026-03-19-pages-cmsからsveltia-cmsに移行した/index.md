@@ -10,15 +10,11 @@ tags:
   - blog
 draft: false
 featured: true
-image:
-  filename: pasted-image-1773944380663.png
-  focal_point: Smart
-  preview_only: false
-  alt_text: Warning notification of GitHub issue on Sveltia CMS
 recommendations:
   - /post/2025-08-24-pages-cms/
   - /post/2011-03-03-dropboxgahtmlgong-kai-wojian-dan-nisuru-at-acappella-eventguan-lian-matomesaitozuo-cheng-sitemita/
   - /post/2014-12-01-wordpress-dot-comkarahatenaburogunioyin-tuyue-sisimasita/
+alt: Warning notification of GitHub issue on Sveltia CMS
 ---
 
 去年の夏に[Pages CMSを導入した](https://chezo.uno/post/2025-08-24-pages-cms/)のだけど、色々と気になる点が出てきたのでSveltia CMSに移行した。
@@ -52,7 +48,7 @@ Pages CMSの小さい不満点が色々と解消されているのがとても�
 
 後はきめ細やかさが色々と伝わってくる。この記事を書いているときに、GitHubの障害が発生していたのだが、それのwarningが出ている。Client sideで動いてるのにこれは感動。
 
-![warning notification of GitHub issue on Sveltia CMS](pasted-image-1773944380663.png)
+![warning notification of GitHub issue on Sveltia CMS](feature.png)
 
 しかも、この画像はクリップボードからスムーズにアップロードすることができた。 Pages CMSではこの画像をスクリーンショットからアップロードしてコンテンツと同じフォルダに置くという営みが非常に難しかったから、感動もひとしおである。(この機能は[ちょうど昨日リリースされた](https://bsky.app/profile/britegrid.io/post/3mhh36afjcp2i)ばかりらしい。なんというスピード感!）
 

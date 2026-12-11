@@ -12,11 +12,6 @@ date: 2023-04-05 13:38:23-07:00
 lastmod: 2023-04-05 13:38:23-07:00
 featured: false
 draft: false
-image:
-  caption: ''
-  focal_point: ''
-  preview_only: false
-projects: []
 keywords:
   - スキー
   - 子供

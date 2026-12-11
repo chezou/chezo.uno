@@ -11,11 +11,6 @@ date: 2023-08-06 16:50:23-07:00
 lastmod: 2023-08-06 16:50:23-07:00
 featured: false
 draft: false
-image:
-  caption: ''
-  focal_point: ''
-  preview_only: false
-projects: []
 keywords:
   - 楽天モバイル
   - sms
