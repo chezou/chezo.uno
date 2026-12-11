@@ -8,8 +8,6 @@ categories:
   - llm
 draft: false
 featured: false
-image:
-  preview_only: false
 tags:
   - development
 summury: Tackling Review Fatigue by Document Driven Agentic Coding
@@ -126,7 +124,7 @@ OSS化するときに社内向けのコードを調整するためにちゃん�
 6.  予定していたPhaseが終わり次のマイルストーンに移るときは、 `docs/milestone1` というフォルダを作り、 `plan.md` を移動、 `docs/plan.md` は空のファイルにして新規マイルストーンを開発開始する。
     
 
-![Commit history](featured.png)
+![Commit history](feature.png)
 
 OSSとしての実際のPRは以下のような感じである。
 

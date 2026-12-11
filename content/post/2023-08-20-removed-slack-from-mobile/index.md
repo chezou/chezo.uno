@@ -10,11 +10,6 @@ date: 2023-08-20 17:44:43-07:00
 lastmod: 2023-08-20 17:44:43-07:00
 featured: false
 draft: false
-image:
-  caption: ''
-  focal_point: ''
-  preview_only: false
-projects: []
 keywords:
   - 通知
   - 会社

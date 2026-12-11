@@ -15,11 +15,6 @@ date: 2022-01-25 18:41:33-08:00
 lastmod: 2022-01-25 18:41:33-08:00
 featured: false
 draft: false
-image:
-  caption: https://chezo.uno/post/2021-04-24-ml-at-work-2nd-edition/ へのレコメンドの例
-  focal_point: Smart
-  preview_only: false
-projects: []
 keywords:
   - prelims
   - レコメンド
@@ -35,6 +30,7 @@ recommendations:
   - /post/2022-01-14-prelims-recommend-hugo/
   - /post/2026-08-04-ブログの推薦用軽量embedding-modelをbekkoに変えようとして、変えれなかった/
   - /post/2025-08-24-pages-cms/
+featureimagecaption: https://chezo.uno/post/2021-04-24-ml-at-work-2nd-edition/ へのレコメンドの例
 ---
 
 

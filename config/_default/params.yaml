@@ -1,292 +1,100 @@
-# ══════════════════════════════════════════════════════════════════════════════
-# HUGO BLOX CONFIGURATION
-# Schema: hugoblox.com/schema/v2
-# Tutorial: https://docs.hugoblox.com/tutorial/
-# Documentation: https://docs.hugoblox.com/
-# ══════════════════════════════════════════════════════════════════════════════
-hugoblox:
-  schema: "2.0"
+# Blowfish theme parameters. Reference: https://blowfish.page/docs/configuration/
+colorScheme: one-light
+defaultAppearance: light
+autoSwitchAppearance: true
 
-  # ────────────────────────────────────────────────────────────────────────────
-  # IDENTITY
-  # Site-level branding (for people/profiles, use the author system in content/authors/)
-  # ────────────────────────────────────────────────────────────────────────────
-  identity:
-    # Site name - shown in navbar, footer, copyright, and browser title by default
-    name: "Democritizing Data"
-    # Legal entity for copyright notices (defaults to name if not set)
-    organization: ""
-    # Schema.org type for structured data
-    type: person                        # person | organization | local_business
-    # Short tagline displayed on your site
-    tagline: ""
-    # Site meta description for search engines and social sharing
-    description: "Leverage data for your life"
-    # Social accounts (used for meta tags like Twitter Cards)
-    social:
-      twitter: ""
+description: "Leverage data for your life"
+mainSections:
+  - post
+  - blog
 
-  # ────────────────────────────────────────────────────────────────────────────
-  # THEME
-  # Color and visual design system
-  # ────────────────────────────────────────────────────────────────────────────
-  theme:
-    # Mode: 'light', 'dark', or 'system' (follows OS preference)
-    mode: system
-    # Theme pack: name from data/themes/ or { light: "x", dark: "y" } for mix-and-match
-    pack: "minimal"
-    # Optional: Override theme pack colors
-    colors:
-      primary: ""                       # Tailwind palette name or hex (e.g., "indigo" or "#6366f1")
-      secondary: ""
-      neutral: ""                       # Affects gray utilities (text-gray-*, bg-gray-*)
-    # Optional: Mode-specific color overrides
-    colors_light: {}
-    colors_dark: {}
-    # Optional: Semantic surface color overrides
-    surfaces:
-      background: ""
-      foreground: ""
-      header:
-        background: ""
-        foreground: ""
-      footer:
-        background: ""
-        foreground: ""
-
-  # ────────────────────────────────────────────────────────────────────────────
-  # TYPOGRAPHY
-  # Font and text sizing
-  # ────────────────────────────────────────────────────────────────────────────
-  typography:
-    # Theme pack: name from data/fonts/
-    # font: "serif"
-    # size: "md"
-    # "academic" tuned for Japanese line metrics — see data/fonts/academic-ja.yaml
-    pack: "academic-ja"
-
-  # ────────────────────────────────────────────────────────────────────────────
-  # LAYOUT
-  # Spacing and shape tokens
-  # ────────────────────────────────────────────────────────────────────────────
-  layout:
-    # Border radius: 'none', 'sm', 'md', 'lg', or 'full'
-    radius: "md"
-    # Spacing density: 'compact', 'comfortable', or 'spacious'
-    spacing: "comfortable"
-    # Avatar shape in author profiles
-    avatar_shape: circle                # circle | square | rounded
-
-  # ────────────────────────────────────────────────────────────────────────────
-  # HEADER
-  # Site header and navigation bar
-  # ────────────────────────────────────────────────────────────────────────────
-  header:
-    enable: true
-    # Header style variant
-    style: navbar                       # navbar | navbar-simple | minimal
-    # Stick to top on scroll
-    sticky: true
-    # Menu alignment
-    align: left                          # left | center | right
-    # Feature toggles
-    search: true
-    theme_toggle: true
-    theme_picker: false
-    language_switcher: false
-    # Call-to-action button
-    cta:
-      enable: false
-      text: ""
-      url: ""
-
-  # ────────────────────────────────────────────────────────────────────────────
-  # FOOTER
-  # Site footer
-  # ────────────────────────────────────────────────────────────────────────────
-  footer:
-    # Footer style variant
-    style: minimal                      # minimal | columns | centered
-    language_switcher: false
-    # Custom footer text (HTML supported)
-    text: ""
-
-  # ────────────────────────────────────────────────────────────────────────────
-  # COPYRIGHT
-  # Legal notices and licensing
-  # ────────────────────────────────────────────────────────────────────────────
-  copyright:
-    # Copyright notice - supports {year}, {name}, {license} placeholders
-    notice: "© Aki Ariga 2017-{year}"
-    license:
-      type: custom
-
-  # ────────────────────────────────────────────────────────────────────────────
-  # SEO
-  # Search engine optimization - overrides and technical settings
-  # ────────────────────────────────────────────────────────────────────────────
-  seo:
-    # Browser tab title override (defaults to identity.name if not set)
-    title: ""
-    # For local_business identity type only
-    location:
-      address:
-        street: ""
-        city: ""
-        region: ""
-        postal_code: ""
-        country: ""
-      coordinates:
-        latitude: null
-        longitude: null
-      phone: ""
-    # AI/LLM crawler guidance (llms.txt)
-    ai:
-      allow:
-        - /
-      disallow: []
-      note: "Guidance for AI crawlers - customize to match your public content."
-      contact: ""
-
-  # ────────────────────────────────────────────────────────────────────────────
-  # CONTENT
-  # Content rendering and behavior
-  # ────────────────────────────────────────────────────────────────────────────
-  content:
-    # Math rendering
-    math:
-      enable: false
-    # Table of contents
-    toc:
-      enable: true
-    # Reading time estimates
-    reading_time:
-      enable: true
-    # Academic citations
-    citations:
-      style: apa
-
-  # ────────────────────────────────────────────────────────────────────────────
-  # SEARCH
-  # Site search
-  # ────────────────────────────────────────────────────────────────────────────
-  search:
-    enable: true
-    # Trending/suggested search terms
-    suggestions: []
-    # Quick action shortcuts in search modal
-    quick_actions: []
-
-  # ────────────────────────────────────────────────────────────────────────────
-  # COMMENTS
-  # User comments system
-  # ────────────────────────────────────────────────────────────────────────────
-  comments:
-    enable: false
-    provider: ""                        # giscus | disqus
-    giscus:
-      repo: ""
-      repo_id: ""
-      category: ""
-      category_id: ""
-    disqus:
-      shortname: ""
-
-  # ────────────────────────────────────────────────────────────────────────────
-  # ANALYTICS
-  # Traffic and behavior analytics
-  # ────────────────────────────────────────────────────────────────────────────
-  analytics:
-    google:
-      measurement_id: ""                # Google Analytics 4: G-XXXXXXXXXX
-    google_tag_manager:
-      container_id: ""                  # GTM-XXXXXXX
-    plausible:
-      domain: ""
-    fathom:
-      site_id: ""
-    pirsch:
-      site_id: ""
-    clarity:
-      project_id: ""
-    baidu:
-      site_id: ""
-
-  # ────────────────────────────────────────────────────────────────────────────
-  # VERIFICATION
-  # Search engine site verification codes
-  # ────────────────────────────────────────────────────────────────────────────
-  verification:
-    google: ""
-    bing: ""
-    baidu: ""
-    yandex: ""
-    pinterest: ""
-    naver: ""
-
-  # ────────────────────────────────────────────────────────────────────────────
-  # REPOSITORY
-  # Source code repository for "Edit this page" links
-  # ────────────────────────────────────────────────────────────────────────────
-  repository:
-    enable: true
-    url: "https://github.com/chezou/chezo.uno"
-    branch: main
-    content_dir: content
-
-  # ────────────────────────────────────────────────────────────────────────────
-  # LOCALE
-  # Regional formatting preferences
-  # ────────────────────────────────────────────────────────────────────────────
-  locale:
-    date_format: "2006-01-02"
-    time_format: "15:04:05-07:00"
-    datetime_format: "2006-01-02 15:04:05 -07:00"
-    address_format: en-us
-
-  # ────────────────────────────────────────────────────────────────────────────
-  # SECURITY
-  # Security headers and policies (requires Netlify integration)
-  # ────────────────────────────────────────────────────────────────────────────
-  security:
-    csp:
-      policy: ""
-      report_only: false
-    frame_options: allow                 # deny | sameorigin | allow - allow enables iframe embedding
-    permissions_policy: ""
-
-  # ────────────────────────────────────────────────────────────────────────────
-  # PRIVACY
-  # Privacy and compliance features
-  # ────────────────────────────────────────────────────────────────────────────
-  privacy:
-    enable: true
-    anonymize_analytics: true
-
-  # ────────────────────────────────────────────────────────────────────────────
-  # DEBUG
-  # Development and debugging (hidden in production)
-  # ────────────────────────────────────────────────────────────────────────────
-  debug:
-    enable: false
-    hud:
-      position: bottom-left             # top-left | top-right | bottom-left | bottom-right
-      opacity: 1.0
-    export_logs: true
-
-  # ────────────────────────────────────────────────────────────────────────────
-  # PREMIUM
-  # Premium features and creator program (affiliates)
-  # ────────────────────────────────────────────────────────────────────────────
-  pro:
-    # Hide "Powered by HugoBlox" attribution
-    # Requires: HugoBlox Premium to support HugoBlox via alternative means
-    # Note: Even with Premium, you can keep this false to support open source!
-    # Get Premium: https://hugoblox.com/premium
-    hide_attribution: false
-    
-    # Affiliate referral code for rewards program
-    # Join affiliate program: https://hugoblox.com/affiliates
-    affiliate_code: ""
+enableSearch: true
+enableCodeCopy: true
+enableA11y: false
+replyByEmail: false
+disableImageOptimization: false
+disableTextInHeader: false
+hotlinkFeatureImage: false
+# Card thumbnails crop to this ratio; 1.5 is the theme default.
+thumbnailAspectRatio: "1.5"
 
 amazonJpAffiliate: chezou-22
+
+author:
+  name: Aki Ariga
+  image: media/authors/aki.webp
+  headline: AI Product Engineer
+  bio: "Staff Software Engineer at LayerX. AI Product Engineer interested in Machine Learning, MLOps, and data-driven business."
+  links:
+    - email: mailto:aki@chezo.uno
+    - mastodon: https://mastodon.social/@chezou
+    - bluesky: https://bsky.app/profile/chezo.uno
+    - google-scholar: https://scholar.google.com/citations?user=mWyeNrwAAAAJ&hl=ja
+    - github: https://github.com/chezou
+    - linkedin: https://www.linkedin.com/in/aki-ariga/
+
+header:
+  layout: basic  # Blowfish default: in the page column, scrolls with the page
+
+footer:
+  showMenu: true
+  showCopyright: true
+  showThemeAttribution: true
+  showAppearanceSwitcher: true
+  showScrollToTop: true
+
+# Stock Blowfish profile home page. The latest-posts and books sections are
+# `list` shortcodes in content/_index.md, because the theme's own "recent"
+# block mixes /blog and /post. /ja/ reuses the same partial
+# (layouts/ja/list.html).
+homepage:
+  layout: background
+  homepageImage: media/top_cover.webp
+  showRecent: false
+
+article:
+  showDate: true
+  showDateUpdated: true
+  showAuthor: true
+  showAuthorBottom: true
+  showHero: true
+  heroStyle: big
+  layoutBackgroundBlur: true
+  layoutBackgroundHeaderSpace: true
+  showBreadcrumbs: false
+  showDraftLabel: true
+  showEdit: true
+  editURL: https://github.com/chezou/chezo.uno/tree/main/content
+  editAppendPath: true
+  seriesOpened: false
+  showHeadingAnchors: true
+  showPagination: true
+  invertPagination: false
+  showReadingTime: true
+  showTableOfContents: true
+  showRelatedContent: false  # enabled for /post and /blog via the cascade in hugo.yaml
+  relatedContentLimit: 3
+  showTaxonomies: true
+  showCategories: true
+  showTags: true
+  showWordCount: false
+  showComments: false
+  sharingLinks: ["bluesky", "mastodon", "facebook", "linkedin", "reddit", "email"]
+
+sitemap:
+  # Hugo Blox listed tag/category pages in sitemap.xml; keep them there.
+  excludedKinds: []
+
+taxonomy:
+  showTermCount: true
+  showHero: false
+  showBreadcrumbs: false
+  showTableOfContents: false
+  cardView: false
+
+term:
+  showHero: false
+  showBreadcrumbs: false
+  showTableOfContents: false
+  groupByYear: false
+  cardView: false

@@ -9,8 +9,6 @@ tags:
 title: 日本国外で出版社と取引をする際の所得税の源泉徴収の扱い
 draft: false
 featured: false
-image:
-  preview_only: false
 keywords:
   - 源泉徴収
   - 所得

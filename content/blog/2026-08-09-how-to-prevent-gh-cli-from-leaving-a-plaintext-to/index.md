@@ -10,18 +10,11 @@ tags:
   - WSL
 draft: false
 featured: false
-image:
-  filename: pexels-christina-morillo-1181253.jpg
-  alt_text: ''
-  caption: <a href="https://www.pexels.com/ja-jp/photo/1181253/">Photo by Christina Morillo on Pexels</a>
-  focal_point: ''
-  placement: 3
-  preview_only: false
-cover: null
 recommendations:
   - /blog/2019-11-26_how-to-release-python-package-from-github-actions-d5a1d8edba6e/
   - /blog/2022-01-25_hugo-content-based-recommendation/
   - /blog/2022-05-21_fastest-way-to-release-python-cli/
+featureimagecaption: <a href="https://www.pexels.com/ja-jp/photo/1181253/">Photo by Christina Morillo on Pexels</a>
 ---
 
 On WSL2 without a working keyring, `gh auth login` falls back to storing the token in plaintext at `~/.config/gh/hosts.yml`. Worse, the OAuth token GitHub CLI issues [never expires until you explicitly revoke it](https://github.com/cli/cli/issues/12009). [A prior article](https://zenn.dev/meijin/articles/gh-cli-auth-token-workaround) covers this problem well.

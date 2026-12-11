@@ -12,24 +12,12 @@ tags:
 aliases: []
 draft: false
 featured: false
-image:
-  filename: pexels-göksun-barış-gökalp-35233446.jpg
-  alt_text: ''
-  caption: <a href="https://www.pexels.com/ja-jp/photo/35233446/">Photo by Göksun Barış Gökalp on Pexels</a>
-  focal_point: Smart
-  placement: null
-  preview_only: true
-cover:
-  image: pexels-göksun-barış-gökalp-35233446.jpg
-  alt_text: <a href="https://www.pexels.com/ja-jp/photo/35233446/">Photo by Göksun Barış Gökalp on Pexels</a>
-  style: ''
-  height: ''
-  position: null
-  icon: null
 recommendations:
   - /post/2025-12-09-2025-12-09-principal-engineer-in-the-gene-of-ai/
   - /post/2026-08-04-ブログの推薦用軽量embedding-modelをbekkoに変えようとして、変えれなかった/
   - /post/2026-04-17-ai時代の転職活動記録/
+featureimagecaption: <a href="https://www.pexels.com/ja-jp/photo/35233446/">Photo by Göksun Barış Gökalp on Pexels</a>
+heroStyle: basic
 ---
 
 英語でメールを書くときに、重ためな内容[^1] を投げるのはAIに生成してもらっている事が多く、そのときに流石にAI臭いとアレかな、と思い [stop-slop](https://github.com/hardikpandya/stop-slop) というskillを使っている。

@@ -9,11 +9,6 @@ date: 2024-02-02 16:42:14-08:00
 lastmod: 2024-02-02 16:42:14-08:00
 featured: false
 draft: false
-image:
-  caption: ''
-  focal_point: ''
-  preview_only: false
-projects: []
 keywords:
   - cloudflare
   - netlify
@@ -44,4 +39,4 @@ The special consideration on build settings is that I need to set the environmen
 The build time is pretty fast, and the PageSpeed Insights score is also improved. I can feel faster access on my browser as well. I'm happy with the migration. Actually, the major reason of slowness was downloading fonts and using Font cache on Cloudflare solved the problem.
 
 ![PageSpeed Insights on Netlify](before.jpg)
-![PageSpeed Insights on Cloudflare Pages with font cache](featured.jpg)
+![PageSpeed Insights on Cloudflare Pages with font cache](feature.jpg)

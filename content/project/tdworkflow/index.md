@@ -11,14 +11,8 @@ categories:
   - workflow
   - digdag
 date: 2019-12-01T18:48:33+09:00
-links:
-  - type: code
-    url: https://github.com/chezou/tdworkflow
-image:
-  caption: ""
-  focal_point: ""
-  preview_only: false
 ---
 
+{{< button href="https://github.com/chezou/tdworkflow" target="_blank" rel="noopener" >}}Code{{< /button >}}
 
 Unofficial Treasure Workflow Client

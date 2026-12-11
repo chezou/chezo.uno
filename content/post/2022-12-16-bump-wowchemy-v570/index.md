@@ -11,11 +11,6 @@ date: 2022-12-16 17:23:22-08:00
 lastmod: 2022-12-16 17:23:22-08:00
 featured: false
 draft: false
-image:
-  caption: ''
-  focal_point: ''
-  preview_only: false
-projects: []
 keywords:
   - 検索
   - yaml

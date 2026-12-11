@@ -13,7 +13,6 @@ tags:
   - development
 draft: false
 featured: false
-image: null
 recommendations:
   - /post/2026-03-21-「agents-sdk-αのtipsを一人で書いていくアドカレ-advent-calendar-2025」を追走した/
   - /post/2026-04-17-ai時代の転職活動記録/

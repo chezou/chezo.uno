@@ -1,0 +1,18 @@
+{{/* Language switch for the two landing pages.
+
+  The site is a single Hugo language (posts are not translations of each
+  other), so the theme's own translation menu never shows. Instead this links
+  between / (English) and /ja/ (Japanese). Japanese pages — /ja/ and every
+  post under /post/ — offer "English"; everything else offers "日本語". */}}
+{{ $isJa := eq (.Params.content_lang | default "") "ja" }}
+{{ $target := cond $isJa "/" "/ja/" }}
+{{ $label := cond $isJa "English" "日本語" }}
+<a
+  href="{{ $target | relURL }}"
+  class="flex items-center bf-icon-color-hover"
+  hreflang="{{ cond $isJa "en" "ja" }}"
+  lang="{{ cond $isJa "en" "ja" }}"
+  title="{{ $label }}">
+  <span class="me-1">{{ partial "icon.html" "language" }}</span>
+  <span class="text-base font-medium break-normal">{{ $label }}</span>
+</a>

@@ -10,11 +10,6 @@ date: 2023-01-27 22:36:50-08:00
 lastmod: 2023-01-27 22:36:50-08:00
 featured: false
 draft: false
-image:
-  caption: ''
-  focal_point: ''
-  preview_only: false
-projects: []
 keywords:
   - 誕生日
   - work permit

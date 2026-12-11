@@ -4,7 +4,6 @@ authors:
 date: 2005-03-03 13:47:48-08:00
 draft: false
 featured: false
-projects: []
 subtitle: ''
 summary: ''
 tags: []

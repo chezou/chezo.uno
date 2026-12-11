@@ -8,7 +8,6 @@ categories: []
 tags: []
 draft: false
 featured: false
-image: null
 recommendations:
   - /post/2017-01-01-fei-ying-yu-neiteibunitotutenoossnomentenansukosuto/
   - /post/2026-07-30-slop-nuki-という日本語レビューskill/

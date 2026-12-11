@@ -13,11 +13,6 @@ categories:
   - digdag
   - lineage
   - sql
-projects: []
-image:
-  caption: sqllineage で Treasure Workflow のリネージを出してみた例
-  focal_point: ''
-  preview_only: false
 keywords:
   - sql
   - 可視化
@@ -33,6 +28,7 @@ recommendations:
   - /post/2019-11-16-tdworkflow/
   - /post/2026-03-29-ワークフローテンプレートをskillに埋め込んで、llmの役割を-生成-から-レンダリング-に変えた話/
   - /post/2019-11-18-digdag-ci/
+featureimagecaption: sqllineage で Treasure Workflow のリネージを出してみた例
 ---
 
 データリネージとは、DBなどでどのデータがどこから来てどこに行った、という「来歴」とも呼ばれる情報です。
@@ -118,6 +114,6 @@ $ sqllineage -g -f output.sql
 
 ブラウザを開けば、このようなColumnレベルやテーブルレベルの lineage が作成でき、拡大縮小もしながら眺められます。
 
-{{< figure src="./featured.webp" title="SQL lineageの例" >}}
+{{< figure src="./feature.webp" title="SQL lineageの例" >}}
 
 ぜひ、試してみてください。

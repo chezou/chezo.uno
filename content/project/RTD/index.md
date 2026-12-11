@@ -9,14 +9,8 @@ tags:
 categories:
   - client
 date: 2019-12-01T18:48:29+09:00
-links:
-  - type: code
-    url: https://github.com/chezou/RTD
-image:
-  caption: ""
-  focal_point: ""
-  preview_only: false
 ---
 
+{{< button href="https://github.com/chezou/RTD" target="_blank" rel="noopener" >}}Code{{< /button >}}
 
 Simple R client for Treasure Data

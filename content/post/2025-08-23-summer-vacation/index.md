@@ -6,8 +6,6 @@ categories:
   - daily
 draft: false
 featured: false
-image:
-  preview_only: false
 keywords:
   - 休み
   - 仕事

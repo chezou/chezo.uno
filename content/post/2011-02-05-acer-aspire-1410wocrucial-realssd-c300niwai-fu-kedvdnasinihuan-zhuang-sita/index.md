@@ -5,12 +5,7 @@ categories: null
 date: 2011-02-05 02:02:47-08:00
 draft: false
 featured: false
-image:
-  caption: ''
-  focal_point: ''
-  preview_only: false
 lastmod: 2011-02-05 02:02:47-08:00
-projects: []
 subtitle: ''
 summary: ''
 tags: []
@@ -30,6 +25,9 @@ recommendations:
   - /post/2017-07-08_mbp--thinkpad-x1-carbon-2017-------46c374167b79/
   - /post/2008-01-18-souiebakokohawu-yu-burogudatuta/
   - /post/2009-10-23-windows7gakita-ru-reta-xp-modeshi-sita/
+# ssd_recovery.png matches Blowfish's *cover* glob; keep it out of the hero/cards.
+showHero: false
+hideFeatureImage: true
 ---
 
 

@@ -12,7 +12,6 @@ tags:
   - agent
 draft: false
 featured: false
-image: null
 recommendations:
   - /post/2026-03-29-ワークフローテンプレートをskillに埋め込んで、llmの役割を-生成-から-レンダリング-に変えた話/
   - /post/2026-04-17-ai時代の転職活動記録/

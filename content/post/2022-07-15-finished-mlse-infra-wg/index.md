@@ -11,11 +11,6 @@ date: 2022-07-15 15:16:04-07:00
 lastmod: 2022-07-15 15:16:04-07:00
 featured: false
 draft: false
-image:
-  caption: ''
-  focal_point: ''
-  preview_only: false
-projects: []
 keywords:
   - 夏合宿
   - 課題

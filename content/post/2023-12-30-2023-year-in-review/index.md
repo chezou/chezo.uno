@@ -6,12 +6,7 @@ categories:
 date: 2023-12-31 00:00:00-08:00
 draft: false
 featured: false
-image:
-  caption: ''
-  focal_point: ''
-  preview_only: false
 lastmod: 2023-12-31 00:00:00-08:00
-projects: []
 subtitle: ''
 summary: ''
 tags: []

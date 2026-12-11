@@ -10,18 +10,9 @@ categories:
   - python
   - digdag
 date: 2022-05-05T18:00:00-07:00
-links:
-  - type: code
-    url: https://github.com/chezou/digdaglog2sql
-  - type: site
-    name: Article
-    url: /blog/2022-05-05-sqllineage-with-digdag-log/
-image:
-  caption: ""
-  focal_point: ""
-  preview_only: false
 featured: true
 ---
 
+{{< button href="https://github.com/chezou/digdaglog2sql" target="_blank" rel="noopener" >}}Code{{< /button >}} {{< button href="/blog/2022-05-05-sqllineage-with-digdag-log/" target="_blank" rel="noopener" >}}Article{{< /button >}}
 
 Extract SQLs from digdag log to visualize SQL lineage.

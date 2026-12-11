@@ -7,11 +7,6 @@ categories:
   - streaming
 date: '2020-05-29 01:54:07-07:00'
 draft: false
-image:
-  caption: Streamingの様子
-  filename: image-from-ios.jpg
-  focal_point: Smart
-  preview_only: false
 tags:
   - youtube live
   - streaming
@@ -32,6 +27,7 @@ recommendations:
   - /post/2015-05-02-machine-learning-casual-talks-number-3-lue-cheng-mlct-yarimasita-number-mlct/
   - /post/2020-07-11-mlse-summer-workshop/
   - /post/2015-05-03-rubyist-dot-club-hazimetemasita-number-rubyistclub/
+featureimagecaption: Streamingの様子
 ---
 
 先日、[Machine Learning Casual Talks #12](https://mlct.connpass.com/event/172550/)というイベントの配信担当をした。

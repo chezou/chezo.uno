@@ -4,9 +4,6 @@ authors:
 categories: []
 date: 2019-06-03 21:33:18-07:00
 description: さる5/30に『n月刊ラムダノート』創刊記念パーティーという名のコルーチン祭りを開催しました。
-image:
-  caption: 会の中で一番嬉しそうだった鹿野さん
-  focal_point: Smart
 lastmod: 2019-06-03 21:33:18-07:00
 title: 『n月刊ラムダノート』創刊記念パーティに登壇しました
 keywords:
@@ -24,6 +21,7 @@ recommendations:
   - /post/2019-03-29_ngekkan-lambda-note-article/
   - /post/2016-12-31-2016nian-wozhen-rifan-tute/
   - /post/2014-12-15-number-ingress-dehurutaimunopuroezientotochu-hui-tutahua/
+featureimagecaption: 会の中で一番嬉しそうだった鹿野さん
 ---
 
 

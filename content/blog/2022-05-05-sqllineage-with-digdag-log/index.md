@@ -15,11 +15,6 @@ date: 2022-05-05 20:31:05-07:00
 lastmod: 2022-05-05 20:31:05-07:00
 featured: false
 draft: false
-image:
-  caption: An example lineage of Treasure Workflow with sqllineage
-  focal_point: ''
-  preview_only: false
-projects: []
 keywords:
   - data
   - sqls
@@ -35,6 +30,7 @@ recommendations:
   - /blog/2017-02-11_visualize-your-massive-data-with-impala-and-redash-afe31133c644/
   - /blog/2026-03-29-embedding-workflow-templates-in-skills-shifting-the-llm-s-role-from-generation-to-rendering/
   - /blog/2017-01-09_tabula-py--extract-table-from-pdf-into-python-dataframe-6c7acfa5f302/
+featureimagecaption: An example lineage of Treasure Workflow with sqllineage
 ---
 
 
@@ -122,6 +118,6 @@ $ sqllineage -g -f output.sql
 
 Now you can see visualization of data linage, both table level and column level.
 
-{{< figure src="./featured.webp" title="An example of SQL lineage" >}}
+{{< figure src="./feature.webp" title="An example of SQL lineage" >}}
 
 Let's try sqllineage!

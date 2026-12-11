@@ -1,0 +1,11 @@
+{{- /* Cloudflare Pages _redirects, one line per front matter alias.
+       Kept from Hugo Blox's netlify integration so old URLs answer with a
+       server-side 301 instead of only the HTML meta-refresh page. */ -}}
+{{- range $page := where site.Pages ".Aliases" "!=" nil -}}
+{{- range $page.Aliases }}
+{{ . }} {{ $page.RelPermalink }} 301
+{{- end }}
+{{- end }}
+{{- range hugo.Data.image_redirects }}
+{{ .from }} {{ .to }} 301
+{{- end }}

@@ -8,8 +8,6 @@ categories:
   - llm
 draft: false
 featured: false
-image:
-  preview_only: false
 summury: Does agentic coding increase review productivity?
 tags:
   - development
@@ -128,7 +126,7 @@ I can't show you the proper commits from when I was adjusting the internal code 
 6.  When the planned phase is finished and it's time to move to the next milestone, create a folder like `docs/milestone1`, move `plan.md` there, and make `docs/plan.md` an empty file to start development on the new milestone.
     
 
-![Commit history](featured.png)
+![Commit history](feature.png)
 
 The actual PR for the open-source project looks like this:
 

@@ -1,0 +1,7 @@
+{{- /* Japanese landing page ( /ja/ ): the stock Blowfish home page (same layout as /),
+     with content/ja/_index.md as its body. The site stays a single Hugo
+     language because posts are not translation pairs, so /ja/ is a plain
+     section that borrows the home partial. */ -}}
+{{ define "main" }}
+  {{ partial (printf "home/%s.html" site.Params.homepage.layout) . }}
+{{ end }}

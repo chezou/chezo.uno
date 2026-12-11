@@ -12,11 +12,6 @@ tags:
   - book
 categories:
   - publish
-projects: []
-image:
-  caption: 仕事ではじめる機械学習 第2版 表紙
-  focal_point: Smart
-  preview_only: false
 keywords:
   - 目次
   - tokoroten
@@ -32,6 +27,7 @@ recommendations:
   - /post/2017-10-20_oreilly-ml-for-business-cf835ff4c128/
   - /post/2018-05-17_mlse-kickoff/
   - /post/2017-04-08-docker-imagewoyong-yi-sitewindows-slash-macosdesumuzunitong-ren-zhi-wozuo-tutahua-sphinxbian/
+featureimagecaption: 仕事ではじめる機械学習 第2版 表紙
 ---
 
 {{< toc >}}

@@ -11,12 +11,6 @@ categories:
 tags: []
 draft: false
 featured: false
-image:
-  placement: null
-  caption: ''
-  focal_point: ''
-  preview_only: false
-  filename: pasted-image-1785114708826.png
 recommendations:
   - /post/2021-12-18-8-months-after-relocating-vancouver/
   - /post/2022-11-13-canada-good thing-bad things/

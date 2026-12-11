@@ -1,0 +1,24 @@
+{{/* Social image for posts whose feature image is set with `featureimage`
+  (what Sveltia CMS writes) rather than by naming the file feature.*.
+  Hugo's built-in opengraph/twitter templates only look for page resources
+  matching *feature*, *cover* or *thumbnail*, so without this such posts
+  would have no og:image at all. */}}
+{{- with .Params.featureimage -}}
+  {{- $p := $.Page -}}
+  {{- $hasNamed := false -}}
+  {{- range slice "*feature*" "*cover*" "*thumbnail*" -}}
+    {{- if ($p.Resources.ByType "image").GetMatch . -}}{{- $hasNamed = true -}}{{- end -}}
+  {{- end -}}
+  {{- if not $hasNamed -}}
+    {{- $url := "" -}}
+    {{- if or (strings.HasPrefix . "http:") (strings.HasPrefix . "https:") -}}
+      {{- $url = . -}}
+    {{- else -}}
+      {{- with or ($p.Resources.Get .) (resources.Get .) -}}{{- $url = .Permalink -}}{{- end -}}
+    {{- end -}}
+    {{- with $url }}
+<meta property="og:image" content="{{ . }}">
+<meta name="twitter:image" content="{{ . }}">
+    {{- end -}}
+  {{- end -}}
+{{- end -}}

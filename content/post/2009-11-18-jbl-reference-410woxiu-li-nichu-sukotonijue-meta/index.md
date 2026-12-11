@@ -5,12 +5,7 @@ categories: null
 date: 2009-11-18 02:11:03-08:00
 draft: false
 featured: false
-image:
-  caption: ''
-  focal_point: ''
-  preview_only: false
 lastmod: 2009-11-18 02:11:03-08:00
-projects: []
 subtitle: ''
 summary: ''
 tags: []

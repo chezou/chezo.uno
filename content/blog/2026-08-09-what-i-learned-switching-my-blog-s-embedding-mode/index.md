@@ -13,18 +13,11 @@ tags:
   - embedding
 draft: false
 featured: false
-image:
-  filename: pexels-matej-bizjak-30497027.jpg
-  alt_text: ''
-  caption: <a href="https://www.pexels.com/ja-jp/photo/30497027/">Photo by Matej Bizjak on Pexels</a>
-  focal_point: ''
-  placement: null
-  preview_only: false
-cover: null
 recommendations:
   - /blog/2022-01-25_hugo-content-based-recommendation/
   - /blog/2025-09-19-review-fatigue/
   - /blog/2026-03-29-embedding-workflow-templates-in-skills-shifting-the-llm-s-role-from-generation-to-rendering/
+featureimagecaption: <a href="https://www.pexels.com/ja-jp/photo/30497027/">Photo by Matej Bizjak on Pexels</a>
 ---
 
 ## Intro

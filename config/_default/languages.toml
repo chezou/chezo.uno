@@ -1,23 +1,17 @@
-# Languages
-#   Create a `[X]` block for each language you want, where X is the language ID.
-#   Refer to https://sourcethemes.com/academic/docs/language/
-
-# Configure the English version of the site.
+# The site runs as a single Hugo language on purpose. English posts live under
+# /blog and Japanese ones under /post, and they are not translations of each
+# other, so Hugo's multilingual mode would only get in the way. The Japanese
+# landing page at /ja/ is a plain section with its own layout
+# (layouts/ja/list.html), and per-page <html lang> comes from `content_lang`
+# (see the cascade in hugo.yaml and layouts/_default/baseof.html).
 [en]
   languageCode = "en-us"
-  # contentDir = "content/en"  # Uncomment for multi-lingual sites, and move English content into `en` sub-folder.
+  languageName = "English"
+  weight = 1
+  title = "Democratizing Data"
 
-#[ja]
-#  languageCode = "ja-JP"
-
-# Uncomment the lines below to configure your website in a second language.
-#[zh]
-#  languageCode = "zh-Hans"
-#  contentDir = "content/zh"
-#  title = "Chinese website title..."
-#  [zh.params]
-#    description = "Site description in Chinese..."
-#  [[zh.menu.main]]
-#    name = "Wo"
-#    url = "#about"
-#    weight = 1
+  [en.params]
+    displayName = "EN"
+    isoCode = "en"
+    rtl = false
+    dateFormat = "2006-01-02"

@@ -1,0 +1,13 @@
+{
+  "name": "Aki Ariga",
+  "image": "media/authors/aki.webp",
+  "bio": "Staff Software Engineer at LayerX. AI Product Engineer interested in Machine Learning, MLOps, and data-driven business.",
+  "social": [
+    { "email": "mailto:aki@chezo.uno" },
+    { "mastodon": "https://mastodon.social/@chezou" },
+    { "bluesky": "https://bsky.app/profile/chezo.uno" },
+    { "google-scholar": "https://scholar.google.com/citations?user=mWyeNrwAAAAJ&hl=ja" },
+    { "github": "https://github.com/chezou" },
+    { "linkedin": "https://www.linkedin.com/in/aki-ariga/" }
+  ]
+}

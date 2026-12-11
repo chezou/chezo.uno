@@ -5,12 +5,7 @@ categories: null
 date: 2015-05-02 14:41:44-07:00
 draft: false
 featured: false
-image:
-  caption: ''
-  focal_point: ''
-  preview_only: false
 lastmod: 2015-05-02 14:41:44-07:00
-projects: []
 subtitle: ''
 summary: ''
 tags: []

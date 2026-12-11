@@ -13,24 +13,12 @@ aliases:
   - /post/2026-04-24-tiktokて勝手にアカウントか作られ続けるのてclaudeてカナタのprivacy法に則って通/
 draft: false
 featured: false
-image:
-  filename: pexels-uma-media-36229753.jpg
-  alt_text: ''
-  caption: <a href="https://www.pexels.com/ja-jp/photo/7481976/">Photo by MART  PRODUCTION on Pexels</a> <a href="https://www.pexels.com/ja-jp/photo/tiktok-36229753/">Photo by UMA media on Pexels</a>
-  focal_point: ''
-  placement: null
-  preview_only: true
-cover:
-  image: pexels-uma-media-36229753.jpg
-  alt_text: <a href="https://www.pexels.com/ja-jp/photo/7481976/">Photo by MART  PRODUCTION on Pexels</a> <a href="https://www.pexels.com/ja-jp/photo/tiktok-36229753/">Photo by UMA media on Pexels</a>
-  style: ''
-  height: ''
-  position: null
-  icon: null
 recommendations:
   - /post/2022-11-28-cancel-japanese-service/
   - /post/2026-08-09-wsl2にghtknを設定してgh-cliがトークンをファイル平文保存するのを防ぐ/
   - /post/2017-01-01-fei-ying-yu-neiteibunitotutenoossnomentenansukosuto/
+featureimagecaption: <a href="https://www.pexels.com/ja-jp/photo/7481976/">Photo by MART  PRODUCTION on Pexels</a> <a href="https://www.pexels.com/ja-jp/photo/tiktok-36229753/">Photo by UMA media on Pexels</a>
+heroStyle: basic
 ---
 
 > [!WARNING]
