@@ -12,8 +12,6 @@ tags:
   - machine learning
   - ml project
   - ml system
-categories:
-  - machine learning
 featured: true
 ---
 
