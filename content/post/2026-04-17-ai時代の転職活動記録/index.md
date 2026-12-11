@@ -11,12 +11,12 @@ tags:
 aliases: []
 draft: false
 featured: false
-recommendations:
-  - /post/2026-03-31-treasure-dataを退職しました/
-  - /post/2016-03-30-zhuan-zhi-simasita/
-  - /post/2026-03-29-ワークフローテンプレートをskillに埋め込んで、llmの役割を-生成-から-レンダリング-に変えた話/
 featureimagecaption: <a href="https://www.pexels.com/ja-jp/photo/6120219/">Photo by Nataliya Vaitkevich on Pexels</a>
 heroStyle: basic
+recommendations:
+  - /post/2026-03-29-ワークフローテンプレートをskillに埋め込んで、llmの役割を-生成-から-レンダリング-に変えた話/
+  - /post/2026-03-31-treasure-dataを退職しました/
+  - /post/2016-03-30-zhuan-zhi-simasita/
 ---
 
 > [!TIP]

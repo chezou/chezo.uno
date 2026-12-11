@@ -24,7 +24,7 @@ keywords:
 recommendations:
   - /post/2025-09-19-review-fatigue/
   - /post/2025-11-25-staff-engineering-path/
-  - /post/2026-07-30-slop-nuki-という日本語レビューskill/
+  - /post/2026-04-17-layerxで働き始めました/
 ---
 
 {{< lead >}}

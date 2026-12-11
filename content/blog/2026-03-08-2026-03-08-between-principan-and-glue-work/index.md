@@ -11,7 +11,7 @@ featured: true
 recommendations:
   - /blog/2026-03-29-embedding-workflow-templates-in-skills-shifting-the-llm-s-role-from-generation-to-rendering/
   - /blog/2025-09-19-review-fatigue/
-  - /blog/2025-05-02-ml-project-and-scrum/
+  - /blog/2026-08-09-what-i-learned-switching-my-blog-s-embedding-mode/
 ---
 
 ## Introduction

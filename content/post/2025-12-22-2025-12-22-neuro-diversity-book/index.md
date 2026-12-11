@@ -16,8 +16,8 @@ keywords:
   - 強い
 recommendations:
   - /post/2015-12-30-2015nian-wozhen-rifan-tute/
+  - /post/2025-09-19-review-fatigue/
   - /post/2025-11-25-staff-engineering-path/
-  - /post/2017-12-23_----------------------701333a45696/
 ---
 
 家族に勧められて冬休みの課題図書よろしくこの本を読んだが、色々と良かった。

@@ -25,11 +25,11 @@ keywords:
   - based
   - post
   - write
-recommendations:
-  - /blog/2025-08-24-configured-pages-cms/
-  - /blog/2026-08-09-what-i-learned-switching-my-blog-s-embedding-mode/
-  - /blog/2022-05-21_fastest-way-to-release-python-cli/
 featureimagecaption: Recommendation example of https://chezo.uno/blog/2017-07-24_simple-way-to-distribute-your-private-python-packages-within-your-organization-fb7af5dbd4c9/
+recommendations:
+  - /blog/2026-08-09-what-i-learned-switching-my-blog-s-embedding-mode/
+  - /blog/2025-08-24-configured-pages-cms/
+  - /blog/2022-05-21_fastest-way-to-release-python-cli/
 ---
 
 {{< lead >}}

@@ -21,7 +21,7 @@ keywords:
 recommendations:
   - /post/2019-11-25-github actions-api token-pypi release/
   - /post/2022-01-14-prelims-recommend-hugo/
-  - /post/2022-01-25-hugo-content-based-recommendation/
+  - /post/2026-08-04-ブログの推薦用軽量embedding-modelをbekkoに変えようとして、変えれなかった/
 ---
 
 
