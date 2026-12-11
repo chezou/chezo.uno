@@ -13,9 +13,7 @@ outputs:
 
 機械学習プロジェクトの進め方とシステム設計をまとめた『[仕事ではじめる機械学習](/publication/machine-learning-for-business/)』（オライリー・ジャパン）の共著者でもあります。韓国語と中国語にも翻訳されています。
 
-ブログ記事を気に入っていただけたら、Buy Me a Coffeeでサポート(投げ銭)してもらえると嬉しいです 😉
-
-<div class="btn-bmc"><a href="https://www.buymeacoffee.com/chezou"><img src="https://img.buymeacoffee.com/button-api/?text=Buy me a tea&emoji=🍵&slug=chezou&button_colour=5F7FFF&font_colour=ffffff&font_family=Lato&outline_colour=000000&coffee_colour=FFDD00" alt="Buy me a tea" /></a></div>
+ブログ記事を気に入っていただけたら、[Buy Me a Coffee](https://www.buymeacoffee.com/chezou)でサポート(投げ銭)してもらえると嬉しいです 😉
 
 {{< button href="/aki_ariga_cv.pdf" >}}CV（英語）をダウンロード{{< /button >}}
 

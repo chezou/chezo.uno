@@ -1,7 +1,7 @@
 {
   "name": "Aki Ariga",
   "image": "media/authors/aki.webp",
-  "bio": "Staff Software Engineer at LayerX. AI Product Engineer interested in Machine Learning, MLOps, and data-driven business.",
+  "bio": "Staff Software Engineer at LayerX and co-author of [Machine Learning at Work](/publication/machine-learning-for-business/) (O'Reilly Japan). AI Product Engineer interested in Machine Learning, MLOps, and data-driven business.\n\nIf you like my blog post, I'm glad if you can buy me a tea 😉\n\n<div class=\"btn-bmc\"><a href=\"https://www.buymeacoffee.com/chezou\"><img src=\"https://img.buymeacoffee.com/button-api/?text=Buy me a tea&emoji=🍵&slug=chezou&button_colour=5F7FFF&font_colour=ffffff&font_family=Lato&outline_colour=000000&coffee_colour=FFDD00\" alt=\"Buy me a tea\" /></a></div>",
   "social": [
     { "email": "mailto:aki@chezo.uno" },
     { "mastodon": "https://mastodon.social/@chezou" },

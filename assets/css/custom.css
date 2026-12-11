@@ -75,10 +75,10 @@ body {
   vertical-align: text-bottom;
 }
 
+/* Buy Me a Tea button in the post author box, kept small next to the bio. */
 .btn-bmc img {
-  margin-top: 0.5rem;
-  margin-bottom: 0.5rem;
-  width: 180px;
+  margin-block: 0.25rem;
+  width: 140px;
 }
 
 /* Landing pages (/ and /ja/) use Blowfish's stock home layout, which puts
@@ -96,9 +96,6 @@ body {
 .text-center .article-link--card {
   text-align: start;
 }
-.btn-bmc img {
-  margin-inline: auto;
-}
 
 /* Book covers on /publication/ pages: shown whole at a modest size instead
    of as a cropped hero (see the showHero cascade in hugo.yaml). */
@@ -111,4 +108,11 @@ img.book-cover {
    thumbnail box instead of cropping it. */
 img[src^="/publication/"].object-cover {
   object-fit: contain;
+}
+
+/* Blowfish's button shortcode is a padded inline link with no margin, so
+   buttons in a row touch. Lay them out as boxes with a little space around. */
+.prose a[role="button"] {
+  display: inline-block;
+  margin: 0.25rem 0.125rem;
 }
