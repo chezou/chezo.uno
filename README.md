@@ -18,8 +18,14 @@ cascade in `config/_default/hugo.yaml`.
 
 ## Build
 
-Requires Hugo **extended** within Blowfish's supported range (0.158.0–0.165.0
-for Blowfish v2.106.0) and Go (for Hugo modules).
+Requires Hugo **extended** within Blowfish's supported range (0.168.0–0.171.0
+for Blowfish v3.12.0) and Go (for Hugo modules).
+
+When bumping Hugo, change `mise.toml` and both `HUGO_VERSION` entries in
+`wrangler.toml` together. Cloudflare Pages reads its build variables from
+`wrangler.toml` (not the dashboard), so a pull request builds its preview with
+the version it sets. A retried deployment keeps the variables it was first
+built with; push a new commit instead.
 
 ```sh
 hugo server            # local preview
@@ -34,4 +40,5 @@ generated from `layouts/index.redirects` and `layouts/index.headers`.
 
 Feature images are page-bundle files named `feature.*`, or set with
 `featureimage`. Other keys used by this site: `featureimagecaption`, `alt`,
-`showHero`, `heroStyle`, `subtitle`, `recommendations` (written by prelims-cli).
+`showHero`, `heroStyle`, `recommendations` (written by prelims-cli). For a
+subtitle, start the body with Blowfish's `{{< lead >}}…{{< /lead >}}` shortcode.

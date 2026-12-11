@@ -36,7 +36,6 @@ collections:
     filter: { field: title, pattern: ".+" }
     fields:
       - { name: title, label: 記事タイトル, widget: string, required: true }
-      - { name: subtitle, label: サブタイトル, widget: string, required: false }
       - { name: summary, label: サマリー, widget: string, required: false }
       - { name: date, label: 日付, widget: datetime, required: true, format: "YYYY-MM-DD HH:mm:ssZ" }
       - { name: lastmod, label: 更新, widget: datetime, required: false, format: "YYYY-MM-DD HH:mm:ssZ" }
@@ -73,7 +72,6 @@ collections:
     filter: { field: title, pattern: ".+" }
     fields:
       - { name: title, label: Title, widget: string, required: true }
-      - { name: subtitle, label: Subtitle, widget: string, required: false }
       - { name: summary, label: Summary, widget: string, required: false }
       - { name: date, label: Date, widget: datetime, required: true, format: "YYYY-MM-DD HH:mm:ssZ" }
       - { name: lastmod, label: Last Modified, widget: datetime, required: false, format: "YYYY-MM-DD HH:mm:ssZ" }

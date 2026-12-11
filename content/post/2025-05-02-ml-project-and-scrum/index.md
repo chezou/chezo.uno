@@ -1,6 +1,5 @@
 ---
 title: 機械学習プロジェクトとスクラム
-subtitle: スクラムは機械学習プロジェクトに向いているのか？
 summary: ''
 authors:
   - aki
@@ -26,9 +25,12 @@ keywords:
 recommendations:
   - /post/2014-08-29-detafen-xi-henoxiang-kihe-ifang-machine-learning-casual-talks-number-2wokai-cui-simasita-number-mlct/
   - /post/2018-05-17_mlse-kickoff/
-  - /post/2025-09-19-review-fatigue/
+  - /post/2018-10-19_treasure-data-------plazma-tech-talk-------3c901d92e973/
 ---
 
+{{< lead >}}
+スクラムは機械学習プロジェクトに向いているのか？
+{{< /lead >}}
 
 機械学習プロジェクトをいくつかこなしてきたが、直感的にはスクラムが機械学習に向いていなさそうというのを思っていた。が、社内で議論をしたときに「Technical Storyを使えばタスクを2週間に収まるように分割できるはず。そして、それをすれば2週間で価値がでるはず」と言われて、ちゃんと反論ができなかったので世の中ではどういう取り組みがあるのかも含めて、言語化するためにこの記事を書いている。
 

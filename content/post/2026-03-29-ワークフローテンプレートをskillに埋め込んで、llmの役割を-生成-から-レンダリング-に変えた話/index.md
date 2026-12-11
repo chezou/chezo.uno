@@ -2,7 +2,6 @@
 aliases:
   - /post/2026-03-29-ワークフローテンフレートをskillに埋め込んてllmの役割を-生成-から-レンタリンク-に変えた話/
 title: ワークフローテンプレートをskillに埋め込んで、LLMの役割を「生成」から「レンダリング」に変えた話
-subtitle: Claude Code skillにJinja2テンプレートを埋め込んでML workflowを生成する
 summary: ''
 date: 2026-03-28 18:03:00-07:00
 lastmod: ''
@@ -18,6 +17,10 @@ recommendations:
   - /post/2026-04-17-ai時代の転職活動記録/
   - /post/2019-12-24-python-custom-scripting/
 ---
+
+{{< lead >}}
+Claude Code skillにJinja2テンプレートを埋め込んでML workflowを生成する
+{{< /lead >}}
 
 ## MLワークフローのLLMによる自動生成の夢
 

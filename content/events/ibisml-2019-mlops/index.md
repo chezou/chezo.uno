@@ -1,8 +1,6 @@
 ---
 title: Challenges for Machine Learning Systems toward Continuous Improvement
 summary: null
-authors:
-  - aki
 tags:
   - mlops
   - machine learning

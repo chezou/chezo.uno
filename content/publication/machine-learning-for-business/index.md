@@ -1,7 +1,5 @@
 ---
 title: 仕事ではじめる機械学習 (Machine Learning at Work)
-authors:
-  - aki
 date: 2017-10-01T00:00:00+09:00
 publishDate: 2019-12-01T17:08:06+09:00
 publication_types:
@@ -14,6 +12,8 @@ tags:
   - ml system
 featured: true
 ---
+
+{{< figure src="feature.jpeg" alt="仕事ではじめる機械学習 cover" class="book-cover" nozoom=true >}}
 
 **Authors:** Aki Ariga, Shinta Nakayama, Takashi Nishibayashi  
 **Publication:** O'Reilly Japan

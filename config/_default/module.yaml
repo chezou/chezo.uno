@@ -1,8 +1,8 @@
 # Blowfish requires Hugo extended between these versions (see its theme.toml /
-# config.toml `module.hugoVersion`). Keep HUGO_VERSION on Cloudflare Pages and
+# config.toml `module.hugoVersion`). Keep HUGO_VERSION in wrangler.toml and
 # mise.toml inside this range when bumping either side.
 hugoVersion:
   extended: true
-  min: "0.158.0"
+  min: "0.168.0"
 imports:
-  - path: github.com/nunocoracao/blowfish/v2
+  - path: github.com/nunocoracao/blowfish/v3

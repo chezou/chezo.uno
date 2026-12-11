@@ -1,0 +1,18 @@
+# Cloudflare Pages configuration for chezo-uno. With this file in the
+# repository, Pages takes the project's variables from here instead of the
+# dashboard. `vars` is not inherited, so each environment lists all of its own.
+#
+# HUGO_VERSION picks the Hugo the Pages build image installs. Keep it in step
+# with mise.toml and inside Blowfish's supported range (module.yaml).
+name = "chezo-uno"
+pages_build_output_dir = "./public"
+compatibility_date = "2026-12-01"
+
+[env.production.vars]
+HUGO_VERSION = "0.171.0"
+# The build command passes this to `hugo -b`, so production pages carry
+# https://chezo.uno in their absolute URLs instead of the deployment's own.
+CF_PAGES_URL = "https://chezo.uno"
+
+[env.preview.vars]
+HUGO_VERSION = "0.171.0"

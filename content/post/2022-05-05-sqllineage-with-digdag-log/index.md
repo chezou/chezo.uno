@@ -1,6 +1,5 @@
 ---
 title: sqllineage を使って digdag のログから Treasure Data のクエリのリネージを作ってみた
-subtitle: オープンソースを使って Hive や Trino のクエリからリネージを作ろう
 date: 2022-05-05 19:58:10-07:00
 summary: ''
 draft: false
@@ -24,12 +23,16 @@ keywords:
   - python
   - レベル
   - 実行
+featureimagecaption: sqllineage で Treasure Workflow のリネージを出してみた例
 recommendations:
   - /post/2019-11-16-tdworkflow/
   - /post/2026-03-29-ワークフローテンプレートをskillに埋め込んで、llmの役割を-生成-から-レンダリング-に変えた話/
-  - /post/2019-11-18-digdag-ci/
-featureimagecaption: sqllineage で Treasure Workflow のリネージを出してみた例
+  - /post/2016-05-05-detawo-ge-suo-niji-merukotodedetahuo-yong-nomin-zhu-hua-gajin-ndahua/
 ---
+
+{{< lead >}}
+オープンソースを使って Hive や Trino のクエリからリネージを作ろう
+{{< /lead >}}
 
 データリネージとは、DBなどでどのデータがどこから来てどこに行った、という「来歴」とも呼ばれる情報です。
 

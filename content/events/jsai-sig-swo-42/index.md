@@ -1,7 +1,6 @@
 ---
 title: "Invited talk: データサイエンティストからみた統合されたデータ分析基盤の恩恵"
 summary: null
-authors: []
 tags: []
 featured: false
 date: 2017-06-27T14:00:00+09:00

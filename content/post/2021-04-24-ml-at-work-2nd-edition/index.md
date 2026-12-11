@@ -23,14 +23,12 @@ keywords:
   - 機械学習
   - オライリー・ジャパン
   - ebook
+featureimagecaption: 仕事ではじめる機械学習 第2版 表紙
 recommendations:
   - /post/2017-10-20_oreilly-ml-for-business-cf835ff4c128/
   - /post/2018-05-17_mlse-kickoff/
-  - /post/2017-04-08-docker-imagewoyong-yi-sitewindows-slash-macosdesumuzunitong-ren-zhi-wozuo-tutahua-sphinxbian/
-featureimagecaption: 仕事ではじめる機械学習 第2版 表紙
+  - /post/2015-09-09-detasaienteisutoyang-cheng-du-ben-ji-jie-xue-xi-ru-men-bian-wodu-nda/
 ---
-
-{{< toc >}}
 
 4/23に「仕事ではじめる機械学習 第2版」を[tokoroten](https://twitter.com/torkoroten)さんと[hagino3000](https://twitter.com/hagino3000)さんとともに出版しました。
 電子版は、Kindleでは購入できない [^2] のでぜひ[オライリー・ジャパンのサイト](https://www.oreilly.co.jp/books/9784873119472/)からDRMフリーのPDF、EPUBをご購入ください。

@@ -1,8 +1,6 @@
 ---
 title: 機械学習システムのデプロイパターン
 summary: null
-authors:
-  - aki
 tags:
   - machine learning
   - ml system

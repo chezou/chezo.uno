@@ -1,6 +1,5 @@
 ---
 title: 3ファイル追加してGitHub ActionsでHugoにレコメンド記事を表示する
-subtitle: prelimsを使ってコンテンツベースのレコメンドをしてみよう
 summary: prelimsとGitHub Actionsを使うことで、Hugoの自分の記事にレコメンド記事を表示できるようになります
 authors:
   - aki
@@ -33,6 +32,9 @@ recommendations:
 featureimagecaption: https://chezo.uno/post/2021-04-24-ml-at-work-2nd-edition/ へのレコメンドの例
 ---
 
+{{< lead >}}
+prelimsを使ってコンテンツベースのレコメンドをしてみよう
+{{< /lead >}}
 
 こんにちは、早いものでもう40の大台が迫ってくる誕生日を迎えました。前日にブースターショットを打ったので、一日中ほとんど寝込んでいました。必要な人のために、[例のリスト](https://www.amazon.jp/hz/wishlist/ls/FH3MHL6LTE02?ref_=wl_share)を置いておきます。
 

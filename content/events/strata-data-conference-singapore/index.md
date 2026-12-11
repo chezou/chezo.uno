@@ -6,7 +6,6 @@ summary:
 date: 2017-12-06T13:45:00+08:00
 publishDate: 2019-12-01T17:33:07+09:00
 
-authors: [aki]
 tags: [machine learning, ml system]
 
 # Is this a featured talk? (true/false)

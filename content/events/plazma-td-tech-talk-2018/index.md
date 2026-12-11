@@ -1,8 +1,6 @@
 ---
 title: Managing Machine Learning workflows on Treasure Data
 summary: null
-authors:
-  - aki
 tags:
   - machine learning
   - workflow

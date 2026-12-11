@@ -1,6 +1,5 @@
 ---
 title: Create data lineage from Trino/Hive queries in digdag log with Python
-subtitle: sqllineage visualize your query log into lineage
 summary: ''
 authors:
   - aki
@@ -33,6 +32,9 @@ recommendations:
 featureimagecaption: An example lineage of Treasure Workflow with sqllineage
 ---
 
+{{< lead >}}
+sqllineage visualize your query log into lineage
+{{< /lead >}}
 
 ## What's data lineage?
 

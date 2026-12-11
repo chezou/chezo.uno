@@ -5,8 +5,8 @@
 # (layouts/ja/list.html), and per-page <html lang> comes from `content_lang`
 # (see the cascade in hugo.yaml and layouts/_default/baseof.html).
 [en]
-  languageCode = "en-us"
-  languageName = "English"
+  locale = "en-us"
+  label = "English"
   weight = 1
   title = "Democratizing Data"
 
