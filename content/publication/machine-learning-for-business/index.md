@@ -13,6 +13,8 @@ tags:
 featured: true
 ---
 
+{{< figure src="feature.jpeg" alt="仕事ではじめる機械学習 cover" class="book-cover" nozoom=true >}}
+
 **Authors:** Aki Ariga, Shinta Nakayama, Takashi Nishibayashi  
 **Publication:** O'Reilly Japan
 

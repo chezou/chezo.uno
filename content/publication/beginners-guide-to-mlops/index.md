@@ -11,6 +11,8 @@ tags:
 featured: true
 ---
 
+{{< figure src="feature.webp" alt="MLOpsの歩き方 (n月刊ラムダノート Vol.1, No.1) cover" class="book-cover" nozoom=true >}}
+
 **Publication:** n月刊ラムダノート, Vol.1, No.1, Lambda Note
 
 This article covers very biginning guide for MLOps, i.e., What is MLOps? How do tech giants make Machine Learning systems? What challenges are important? or major open sources for MLOps. This article is written in Japanese.

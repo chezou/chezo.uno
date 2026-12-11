@@ -88,3 +88,16 @@ body {
 .btn-bmc img {
   margin-inline: auto;
 }
+
+/* Book covers on /publication/ pages: shown whole at a modest size instead
+   of as a cropped hero (see the showHero cascade in hugo.yaml). */
+img.book-cover {
+  max-width: 16rem;
+  margin-inline: auto;
+}
+
+/* List and card thumbnails of books: fit the whole cover in the landscape
+   thumbnail box instead of cropping it. */
+img[src^="/publication/"].object-cover {
+  object-fit: contain;
+}

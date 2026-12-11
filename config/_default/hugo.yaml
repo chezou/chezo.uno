@@ -17,6 +17,12 @@ cascade:
     target:
       path: "{/publication/**,/events/**}"
       kind: page
+  # Books: no hero. Blowfish crops heroes to a wide band, which cuts book
+  # covers; the cover is shown whole in the body instead (img.book-cover).
+  - showHero: false
+    target:
+      path: "/publication/**"
+      kind: page
   # Per-page content language, read by layouts/_default/baseof.html for
   # <html lang>. Named content_lang because Hugo reserves `lang` and rejects it
   # in cascade. The site is configured as a single Hugo language, so every page
