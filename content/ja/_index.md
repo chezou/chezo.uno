@@ -19,6 +19,6 @@ outputs:
 
 {{< list title="最近の記事" cardView=true limit=6 where="Section" value="post" >}}
 
-[記事一覧へ →](/post/) · [English posts →](/)
+[記事一覧へ →](/post/) · [English posts →](/blog/)
 
 {{< list title="著書" cardView=true limit=6 where="Section" value="publication" >}}
