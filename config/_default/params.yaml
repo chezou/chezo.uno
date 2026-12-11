@@ -71,7 +71,7 @@ article:
   invertPagination: false
   showReadingTime: true
   showTableOfContents: true
-  showRelatedContent: true
+  showRelatedContent: false  # enabled for /post and /blog via the cascade in hugo.yaml
   relatedContentLimit: 3
   showTaxonomies: true
   showCategories: true
