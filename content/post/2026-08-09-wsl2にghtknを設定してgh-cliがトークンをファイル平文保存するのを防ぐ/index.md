@@ -6,7 +6,7 @@ date: 2026-08-09 12:27:00-07:00
 lastmod: ''
 categories: []
 tags:
-  - wsl
+  - WSL
   - github
 aliases: []
 draft: false
