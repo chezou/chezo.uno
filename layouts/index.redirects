@@ -6,6 +6,15 @@
 {{ . }} {{ $page.RelPermalink }} 301
 {{- end }}
 {{- end }}
+{{- /* The old per-project pages and their list now redirect: each page to
+       its repository, the list to /projects/ (data/projects.yaml). */}}
+/project/ /projects/ 301
+/project/index.xml /projects/ 301
+{{- range $p := hugo.Data.projects }}
+{{- with $p.slug }}
+/project/{{ lower . }}/ {{ $p.url }} 301
+{{- end }}
+{{- end }}
 {{- range hugo.Data.image_redirects }}
 {{ .from }} {{ .to }} 301
 {{- end }}

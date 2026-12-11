@@ -1,0 +1,18 @@
+{{- /* The project list on /projects/, from data/projects.yaml: name (linking
+     to the repository), a one-line description and any extra links. */ -}}
+<section class="not-prose w-full grid gap-4 sm:grid-cols-2 my-8">
+  {{- range hugo.Data.projects }}
+    <div class="rounded-md border border-neutral-200 p-4 dark:border-neutral-700">
+      <a href="{{ .url }}" target="_blank" rel="noopener"
+        class="flex items-center gap-2 text-lg font-bold text-neutral-800 decoration-primary-500 hover:underline hover:underline-offset-2 dark:text-neutral">
+        <span class="text-neutral-500 dark:text-neutral-400">{{ partial "icon.html" "github" }}</span>{{ .name }}
+      </a>
+      <p class="mt-2 text-neutral-700 dark:text-neutral-300">{{ .description }}</p>
+      {{- with .links }}
+        <p class="mt-2 text-sm">
+          {{- range $i, $l := . }}{{ if $i }} · {{ end }}<a class="text-primary-700 hover:underline dark:text-primary-400" href="{{ $l.url }}"{{ if hasPrefix $l.url "http" }} target="_blank" rel="noopener"{{ end }}>{{ $l.name }}</a>{{ end -}}
+        </p>
+      {{- end }}
+    </div>
+  {{- end }}
+</section>

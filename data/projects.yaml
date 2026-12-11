@@ -1,0 +1,58 @@
+# Projects shown on /projects/ (layouts/shortcodes/projects.html), in this
+# order. `slug` is the name of the old /project/<slug>/ page, which now
+# redirects to `url` (layouts/index.redirects); leave it out for new entries.
+- name: prelims-cli
+  description: Front matter post-processor for Hugo, used for related-article recommendations on this blog
+  url: https://github.com/chezou/prelims-cli
+- name: VanGohan PDF
+  slug: vangohan-pdf
+  description: Notion scraper to generate PDFs of VanGohan's printable recipes
+  url: https://github.com/chezou/vangohan-pdf
+  links:
+    - name: Website
+      url: https://vangohan.chezo.uno
+- name: digdaglog2sql
+  slug: digdaglog2sql
+  description: Extract SQLs from digdag log to visualize SQL lineage
+  url: https://github.com/chezou/digdaglog2sql
+  links:
+    - name: Blog post
+      url: /blog/2022-05-05-sqllineage-with-digdag-log/
+- name: tabula-py
+  slug: tabula-py
+  description: Extract tables in PDF into pandas DataFrame
+  url: https://github.com/chezou/tabula-py
+  links:
+    - name: Docs
+      url: https://tabula-py.readthedocs.io/en/latest/
+- name: Mykytea
+  slug: mykytea
+  description: Python/Ruby wrapper for KyTea
+  url: https://github.com/chezou/Mykytea-python
+  links:
+    - name: Ruby
+      url: https://github.com/chezou/Mykytea-ruby
+- name: tdworkflow
+  slug: tdworkflow
+  description: Unofficial Treasure Workflow client
+  url: https://github.com/chezou/tdworkflow
+- name: cookiecutter-digdag
+  slug: digdag-cookiecutter
+  description: A template that generates digdag workflows for SQL and Python
+  url: https://github.com/chezou/cookiecutter-digdag
+- name: RTD
+  slug: RTD
+  description: Simple R client for Treasure Data
+  url: https://github.com/chezou/RTD
+- name: Docker Sphinx Recommonmark
+  slug: docker-sphinx-recommonmark
+  description: Sphinx documentation toolchain, including LaTeX and recommonmark, in a Docker image
+  url: https://github.com/chezou/docker-sphinx-recommonmark
+- name: Notebooks
+  slug: notebooks
+  description: Tutorials for machine learning and data science, written in Japanese
+  url: https://github.com/chezou/notebooks
+- name: Machine Learning in Production Wiki
+  slug: ml-in-production
+  description: Machine learning infrastructure, architecture and operation for productionization
+  url: https://github.com/chezou/ml_in_production/wiki
