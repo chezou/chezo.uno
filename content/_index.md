@@ -8,7 +8,7 @@ description: "Leverage data for your life"
 
 As a Vancouver-based Staff Software Engineer at [LayerX](https://layerx.co.jp/), I specialize in Human-in-the-loop systems, ML product development, and MLOps. I am driven by the mission to use machine learning and AI to make a meaningful difference for both businesses and society.
 
-I'm also a co-author of [*Machine Learning at Work*](/publication/machine-learning-for-business/) (O'Reilly Japan), a practical guide to running ML projects and designing ML systems. It is now in its second edition and has been translated into Korean and Chinese.
+I'm also a co-author of [*Machine Learning at Work*](/publication/machine-learning-for-business/) (O'Reilly Japan), a practical guide to running ML projects and designing ML systems. It has also been translated into Korean and Chinese.
 
 If you like my blog post, I'm glad if you can buy me a tea 😉
 
