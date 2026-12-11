@@ -40,8 +40,9 @@ defaultContentLanguage: en
 hasCJKLanguage: true
 defaultContentLanguageInSubdir: false
 removePathAccents: false
+# Blowfish's default: 100 posts per list page (/post/ spans a few pages).
 pagination:
-  pagerSize: 10
+  pagerSize: 100
 enableEmoji: true
 enableRobotsTXT: true
 footnotereturnlinkcontents: <sup>^</sup>

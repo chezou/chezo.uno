@@ -80,16 +80,6 @@ article:
   showComments: false
   sharingLinks: ["bluesky", "mastodon", "facebook", "linkedin", "reddit", "email"]
 
-list:
-  showHero: false
-  showBreadcrumbs: false
-  showSummary: true
-  showTableOfContents: false
-  showCards: true
-  groupByYear: true
-  cardView: false
-  constrainItemsWidth: false
-
 sitemap:
   # Hugo Blox listed tag/category pages in sitemap.xml; keep them there.
   excludedKinds: []
