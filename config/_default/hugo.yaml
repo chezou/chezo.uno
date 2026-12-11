@@ -12,6 +12,12 @@ cascade:
     target:
       path: "{/post/**,/blog/**}"
       kind: page
+  # Books, talks and projects: no author box (they keep `authors` for the
+  # /author/... taxonomy pages).
+  - showAuthor: false
+    target:
+      path: "{/publication/**,/events/**,/project/**}"
+      kind: page
   # Per-page content language, read by layouts/_default/baseof.html for
   # <html lang>. Named content_lang because Hugo reserves `lang` and rejects it
   # in cascade. The site is configured as a single Hugo language, so every page

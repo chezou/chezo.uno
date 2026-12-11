@@ -1,6 +1,8 @@
 {{- /* Vendored from Blowfish v2.106.0 (layouts/_default/single.html). Only
-     the `subtitle` paragraph under the title is added: posts written for Hugo
-     Blox use that front matter key and Blowfish ignores it. Re-check against
+     the `subtitle` paragraph under the title is added (posts written for Hugo
+     Blox use that front matter key and Blowfish ignores it), and the
+     `authors` branch of SingleAuthor also honours showAuthor, which upstream
+     only checks when a page has no `authors`. Re-check against
      upstream when bumping the theme. */ -}}
 {{ define "main" }}
   {{ .Scratch.Set "scope" "single" }}
@@ -123,7 +125,7 @@
     {{ $baseURL = delimit (slice $baseURL "/") "" }}
   {{ end }}
 
-  {{ if .Page.Params.authors }}
+  {{ if and .Page.Params.authors (.Params.showAuthor | default (site.Params.article.showAuthor | default true)) }}
     {{ range $author := .Page.Params.authors }}
       {{ $authorData := index $authorsData $author }}
       {{- if $authorData -}}
