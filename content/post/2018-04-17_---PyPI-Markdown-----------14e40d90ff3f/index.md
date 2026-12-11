@@ -66,7 +66,7 @@ long\_description\_content\_type=”text/markdown”,
 $ python setup.py bdist\_wheel  
 $ twine upload dist/\*
 
-{{< figure src="1_dskznp-UI9jw4D9L6gAQLA.png" title="test.pypi.orgのMarkdownのドキュメントの様子" >}}
+{{< figure src="1_dskznp-UI9jw4D9L6gAQLA.png" caption="test.pypi.orgのMarkdownのドキュメントの様子" alt="test.pypi.orgのMarkdownのドキュメントの様子" >}}
 
 今回はこれだけのためにpatch versionを上げるのもなぁということで、test.pypi.orgにあげています。
 

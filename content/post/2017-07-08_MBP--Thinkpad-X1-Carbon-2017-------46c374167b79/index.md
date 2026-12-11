@@ -112,7 +112,7 @@ pip install jupyter notebook
 
 jupyter notebook
 
-{{< figure src="0_fKbgSjEf0bSSnsUV_.jpg" title="jupyter notebook on Windows 10" >}}
+{{< figure src="0_fKbgSjEf0bSSnsUV_.jpg" caption="jupyter notebook on Windows 10" alt="jupyter notebook on Windows 10" >}}
 
 #### irubyのインストール
 

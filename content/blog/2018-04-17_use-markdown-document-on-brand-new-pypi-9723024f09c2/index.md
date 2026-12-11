@@ -72,7 +72,7 @@ $ python setup.py bdist_wheel
 $ twine upload dist/*
 ```
 
-{{< figure src="1__TsTQiTt6wOa5zxTxQzpTsQ.png" title="The Markdown document was rendered!" >}}
+{{< figure src="1__TsTQiTt6wOa5zxTxQzpTsQ.png" caption="The Markdown document was rendered!" alt="The Markdown document was rendered!" >}}
 The Markdown document was rendered!
 
 CAVEAT: I didn’t upgrade PyPI because it is too much to bump up for just rendering Markdown. I [tested on test.pypi.org](https://test.pypi.org/project/tabula-py/1.0.0/).

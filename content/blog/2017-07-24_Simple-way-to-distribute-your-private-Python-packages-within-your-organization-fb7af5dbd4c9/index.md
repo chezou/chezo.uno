@@ -27,7 +27,7 @@ recommendations:
 ---
 
 
-{{< figure src="0_YSlLMz01REAp_q_y.png" title="[https://www.irasutoya.com/2017/05/blog-post\_22.html](https://www.irasutoya.com/2017/05/blog-post_22.html)" >}}
+{{< figure src="0_YSlLMz01REAp_q_y.png" caption="[https://www.irasutoya.com/2017/05/blog-post\_22.html](https://www.irasutoya.com/2017/05/blog-post_22.html)" alt="https://www.irasutoya.com/2017/05/blog-post\_22.html" >}}
 [https://www.irasutoya.com/2017/05/blog-post\_22.html](http://www.irasutoya.com/2017/05/blog-post_22.html)
 
 _This article is a translation of_ [_this article_](https://gist.github.com/aodag/9a8118d06998b674e2d9597c6d02a6db)_, originally written by_ [_aodag_](https://github.com/aodag) _in Japanese. I translated it with his permission. This article is aimed to know simple ways to prepare internal Python package host like a_ [_local gem server on Ruby_](http://guides.rubygems.org/run-your-own-gem-server/)_._

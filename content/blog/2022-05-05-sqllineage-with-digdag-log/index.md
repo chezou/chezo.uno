@@ -42,7 +42,7 @@ Data lineage is something to describe "Where this data comes from and where it g
 
 I learned this term in my previous job. They provided "Cloudera Navigator" which includes data lineage from execution logs of Hive/Spark etc.
 
-{{< figure src="./nav_lineage.webp" title="lineage of Cloudera Navigator via https://docs.cloudera.com/documentation/enterprise/6/6.3/topics/cn_lineage_generation.html" >}}
+{{< figure src="./nav_lineage.webp" caption="lineage of Cloudera Navigator via https://docs.cloudera.com/documentation/enterprise/6/6.3/topics/cn_lineage_generation.html" alt="lineage of Cloudera Navigator via https://docs.cloudera.com/documentation/enterprise/6/6.3/topics/cn_lineage_generation.html" >}}
 
 ## sqllineage is awesome open source tool for visualizing lineage
 
@@ -120,6 +120,6 @@ $ sqllineage -g -f output.sql
 
 Now you can see visualization of data linage, both table level and column level.
 
-{{< figure src="./feature.webp" title="An example of SQL lineage" >}}
+{{< figure src="./feature.webp" caption="An example of SQL lineage" alt="An example of SQL lineage" >}}
 
 Let's try sqllineage!
