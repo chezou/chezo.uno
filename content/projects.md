@@ -12,6 +12,4 @@ sharingLinks: false
 
 I'm passionate about open source software and have worked on various projects. Here are some of them.
 
-{{< featured-cards section="project" >}}
-
-See [all projects](/project/).
+{{< projects >}}
