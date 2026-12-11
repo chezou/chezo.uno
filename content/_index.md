@@ -16,6 +16,6 @@ If you like my blog post, I'm glad if you can buy me a tea 😉
 
 {{< list title="Recent Posts" cardView=true limit=6 where="Section" value="blog" >}}
 
-[All posts →](/blog/) · [日本語の記事はこちら →](/ja/)
+[All posts →](/blog/) · [日本語の記事はこちら →](/post/)
 
 {{< list title="Featured Publications" cardView=true limit=6 where="Section" value="publication" >}}
