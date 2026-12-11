@@ -78,7 +78,7 @@ body {
 /* Buy Me a Tea button in the post author box, kept small next to the bio. */
 .btn-bmc img {
   margin-block: 0.25rem;
-  width: 120px;
+  width: 140px;
 }
 
 /* Landing pages (/ and /ja/) use Blowfish's stock home layout, which puts
