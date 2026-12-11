@@ -7,8 +7,8 @@ the [Blowfish](https://blowfish.page/) theme (imported as a Hugo module).
 
 - `content/blog/` — English posts (`/blog/...`)
 - `content/post/` — Japanese posts (`/post/...`)
-- `content/_index.md` — English landing page `/`, rendered by `layouts/index.html`
-- `content/ja/_index.md` — Japanese landing page `/ja/`, rendered by `layouts/ja/list.html`
+- `content/_index.md` — English landing page `/` (Blowfish stock `profile` home layout; latest posts and books are `list` shortcodes in the body)
+- `content/ja/_index.md` — Japanese landing page `/ja/` (`layouts/ja/list.html` reuses the same profile partial)
 - `content/publication/`, `content/events/`, `content/project/` — books, talks, OSS
 - `static/admin/` — Sveltia CMS
 

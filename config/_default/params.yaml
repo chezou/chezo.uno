@@ -43,10 +43,12 @@ footer:
   showAppearanceSwitcher: true
   showScrollToTop: true
 
-# The home page uses its own layout (layouts/index.html); these only matter for
-# the theme's built-in partials.
+# Stock Blowfish profile home page. The latest-posts and books sections are
+# `list` shortcodes in content/_index.md, because the theme's own "recent"
+# block mixes /blog and /post. /ja/ reuses the same partial
+# (layouts/ja/list.html).
 homepage:
-  layout: custom
+  layout: profile
   showRecent: false
 
 article:
