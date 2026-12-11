@@ -10,9 +10,6 @@ summary: ""
 tags:
   - machine learning
   - mlops
-categories:
-  - machine learning
-  - mlops
 featured: true
 ---
 
