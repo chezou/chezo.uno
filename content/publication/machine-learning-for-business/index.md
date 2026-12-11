@@ -2,8 +2,6 @@
 title: 仕事ではじめる機械学習 (Machine Learning at Work)
 authors:
   - aki
-  - Shinta Nakayama
-  - Takashi Nishibayashi
 date: 2017-10-01T00:00:00+09:00
 publishDate: 2019-12-01T17:08:06+09:00
 publication_types:
@@ -19,6 +17,7 @@ categories:
 featured: true
 ---
 
+**Authors:** Aki Ariga, Shinta Nakayama, Takashi Nishibayashi  
 **Publication:** O'Reilly Japan
 
 First book for how to design Machine Learning systems and how to proceed Machine Learning projects. This book is originally written in Japanese, but available in Korean, Simplified Chinese, and Traditional Chinese.
