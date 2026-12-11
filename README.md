@@ -21,10 +21,11 @@ cascade in `config/_default/hugo.yaml`.
 Requires Hugo **extended** within Blowfish's supported range (0.168.0–0.171.0
 for Blowfish v3.12.0) and Go (for Hugo modules).
 
-When bumping Hugo, change `mise.toml` and the `HUGO_VERSION` variable in
-Cloudflare Pages (Production and Preview) together. A retried Cloudflare
-deployment keeps the variables it was first built with, so push a new commit
-to build with the new version.
+When bumping Hugo, change `mise.toml` and both `HUGO_VERSION` entries in
+`wrangler.toml` together. Cloudflare Pages reads its build variables from
+`wrangler.toml` (not the dashboard), so a pull request builds its preview with
+the version it sets. A retried deployment keeps the variables it was first
+built with; push a new commit instead.
 
 ```sh
 hugo server            # local preview
