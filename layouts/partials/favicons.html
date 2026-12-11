@@ -1,0 +1,13 @@
+{{- /* Site icons, generated at build time from assets/media/icon.png (the
+     same source Hugo Blox used). Blowfish otherwise links its own
+     favicon-*.png / apple-touch-icon.png from the theme's static/, which
+     browsers prefer over static/favicon.ico. */ -}}
+{{- with resources.Get "media/icon.png" }}
+  {{- $i32 := .Fill "32x32 Center png" }}
+  {{- $i16 := .Fill "16x16 Center png" }}
+  {{- $i180 := .Fill "180x180 Center png" }}
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ $i32.RelPermalink }}">
+  <link rel="icon" type="image/png" sizes="16x16" href="{{ $i16.RelPermalink }}">
+  <link rel="apple-touch-icon" sizes="180x180" href="{{ $i180.RelPermalink }}">
+{{- end }}
+<link rel="icon" href="{{ "favicon.ico" | relURL }}" sizes="any">
