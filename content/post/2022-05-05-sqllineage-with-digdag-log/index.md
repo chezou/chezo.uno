@@ -39,7 +39,7 @@ recommendations:
 自分がこの言葉を知ったのは、前職でCloudera Navigatorという製品を扱ったときにこの機能が実装されていることを知りました。
 引き継いだ複雑なSQLなどのワークフローを渡されたときに、どういう流れになっているのかを可視化できるのがとても魅力でした。
 
-{{< figure src="./nav_lineage.webp" title="Cloudera Navigatorのlineage。 https://docs.cloudera.com/documentation/enterprise/6/6.3/topics/cn_lineage_generation.html より" >}}
+{{< figure src="./nav_lineage.webp" caption="Cloudera Navigatorのlineage。 https://docs.cloudera.com/documentation/enterprise/6/6.3/topics/cn_lineage_generation.html より" alt="Cloudera Navigatorのlineage。 https://docs.cloudera.com/documentation/enterprise/6/6.3/topics/cn_lineage_generation.html より" >}}
 
 そんなlineageですが、Pythonの sqllineage というパッケージで分析・可視化できることを知りました。
 
@@ -117,6 +117,6 @@ $ sqllineage -g -f output.sql
 
 ブラウザを開けば、このようなColumnレベルやテーブルレベルの lineage が作成でき、拡大縮小もしながら眺められます。
 
-{{< figure src="./feature.webp" title="SQL lineageの例" >}}
+{{< figure src="./feature.webp" caption="SQL lineageの例" alt="SQL lineageの例" >}}
 
 ぜひ、試してみてください。

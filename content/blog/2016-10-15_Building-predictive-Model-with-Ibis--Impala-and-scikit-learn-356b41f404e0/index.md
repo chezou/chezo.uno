@@ -37,7 +37,7 @@ recommendations:
 
 Ibis is a bridge between Python and Big Data. Ibis enables pandas handling Big Data.
 
-{{< figure src="1_pLXvJbXk8kJU09iwc4Dbdg.png" title="architecture of Ibis" >}}
+{{< figure src="1_pLXvJbXk8kJU09iwc4Dbdg.png" caption="architecture of Ibis" alt="architecture of Ibis" >}}
 architecture of Ibis
 
 For more detail, see Wes’s presentation.

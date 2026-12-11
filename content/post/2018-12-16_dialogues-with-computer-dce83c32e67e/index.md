@@ -32,7 +32,7 @@ recommendations:
 
 Rのtest frameworkのtestthatの煽り力が高い
 
-{{< figure src="1_PGBQH3d34YhCCfZ7XtTjSg.png" title="**Frustration is a natural part of programming :)**" >}}
+{{< figure src="1_PGBQH3d34YhCCfZ7XtTjSg.png" caption="**Frustration is a natural part of programming :)**" alt="Frustration is a natural part of programming :)" >}}
 
 ちぇぞーさんまた煽られてるの
 

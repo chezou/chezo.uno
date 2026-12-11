@@ -40,7 +40,7 @@ After clicking Database icon, you can add data sources.
 
 This time, I set configurations as follows:
 
-{{< figure src="1_gMPHyBohg3nZKTDxtm_b_w.png" title="Example configuration" >}}
+{{< figure src="1_gMPHyBohg3nZKTDxtm_b_w.png" caption="Example configuration" alt="Example configuration" >}}
 Example configuration
 
 *   Type: Impala
@@ -54,5 +54,5 @@ Example configuration
 
 Now, you can select Impala as a data source.
 
-{{< figure src="1_Kk90BhI7L42fmIXPAn_mgg.png" title="Result of Impala query" >}}
+{{< figure src="1_Kk90BhI7L42fmIXPAn_mgg.png" caption="Result of Impala query" alt="Result of Impala query" >}}
 Result of Impala query

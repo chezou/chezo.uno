@@ -36,4 +36,4 @@ recommendations:
 
 一度生で見れたのは幸せでした。二回目もみたくなったくらい。
 
-{{< figure src="p_1600_1200_d07a4775-6c1b-4fe7-8a6f-91034d676bc0.jpeg" title="RENT Billboard" >}}
+{{< figure src="p_1600_1200_d07a4775-6c1b-4fe7-8a6f-91034d676bc0.jpeg" caption="RENT Billboard" alt="RENT Billboard" >}}

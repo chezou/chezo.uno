@@ -44,19 +44,19 @@ featureimagecaption: 秋の紅葉
 
 春はあちこちに植えられた桜がお出迎えしてくれましたが、（熱波も来たけど）30度を超えることがまずない乾燥した爽やかな夏、色とりどりの紅葉がきれいな秋、たまに雪が降る冬と、とても変化がはっきりしています。東京より少し寒い地域にいるのとあまり変わらない感じですね。
 
-{{< figure src="./spring.webp" title="Spring" >}}
-{{< figure src="./summer_1.webp" title="Summer 1" >}}
-{{< figure src="./summer_2.webp" title="Summer 2" >}}
-{{< figure src="./fall_1.webp" title="Fall 1" >}}
-{{< figure src="./fall_2.webp" title="Fall 2" >}}
-{{< figure src="./winter.webp" title="Winter" >}}
+{{< figure src="./spring.webp" caption="Spring" alt="Spring" >}}
+{{< figure src="./summer_1.webp" caption="Summer 1" alt="Summer 1" >}}
+{{< figure src="./summer_2.webp" caption="Summer 2" alt="Summer 2" >}}
+{{< figure src="./fall_1.webp" caption="Fall 1" alt="Fall 1" >}}
+{{< figure src="./fall_2.webp" caption="Fall 2" alt="Fall 2" >}}
+{{< figure src="./winter.webp" caption="Winter" alt="Winter" >}}
 
 ## インターネットは速い
 
 Shawというケーブルテレビ系のネットを使っていますが、1GBの契約で900Mbps前後出るので結構速いです。
 先日、gfx氏の奥さんのお勧めするtp-linkのdeco AX3000にしたら無線でも800Mbps台出ました。
 
-{{< figure src="./IMG_0625.webp" title="deco AX3000" >}}
+{{< figure src="./IMG_0625.webp" caption="deco AX3000" alt="deco AX3000" >}}
 
 {{< amazon asin="B0873HWX1W" title="TP-Link WiFi 無線LANルーター Wi-Fi6 2402 + 574 Mbps メッシュWi-Fiシステム 3年保証 Deco X60 1ユニット" >}}
 
@@ -89,23 +89,23 @@ basukeさんがお勧めしてるノンアルコールビールAthletic Brewing�
 
 {{< x user="chezou" id="1426724362736918529" >}}
 
-{{< figure src="./IMG_0567.webp" title="Tortia Pizza" >}}
+{{< figure src="./IMG_0567.webp" caption="Tortia Pizza" alt="Tortia Pizza" >}}
 
 トルティーヤ記事を使ったピザ([レシピ](https://www.allrecipes.com/recipe/258013/easy-tortilla-pizza/))。サルサソースやワカモレ、トルティーヤチップなどメキシカンの食材も豊富なのが楽しい。
 
-{{< figure src="./IMG_0535.webp" title="Sanma" >}}
+{{< figure src="./IMG_0535.webp" caption="Sanma" alt="Sanma" >}}
 
 日系スーパーでサンマを買って焼いた様子([レシピ](https://gacham.hatenablog.com/entry/sanma_bake_broil))。これもガスオーブンでいい感じに焼ける。
 
-{{< figure src="./IMG_0207.webp" title="Home made humburger" >}}
+{{< figure src="./IMG_0207.webp" caption="Home made humburger" alt="Home made humburger" >}}
 
 チーズをとけさせるのを忘れたお手製ハンバーガー。ハンバーガー用の冷凍パティとパンを買ってきて挟むだけのお手軽品。
 
-{{< figure src="./IMG_0622.webp" title="karaage" >}}
+{{< figure src="./IMG_0622.webp" caption="karaage" alt="karaage" >}}
 
 エアフライヤーで揚げた唐揚げ([レシピ](https://airfryd.com/air-fryer-chicken-karaage-japanese-fried-chicken/))。こっちだと肉は塊でドンと売ってることや、油を固める製品が高いので、エアフライヤーでトンカツや唐揚げをしてる
 
-{{< figure src="./IMG_0621.webp" title="Air fryer" >}}
+{{< figure src="./IMG_0621.webp" caption="Air fryer" alt="Air fryer" >}}
 
 ティファールのエアフライヤー。中を見てみると電熱線とファン、そしてアナログタイマーというシンプルな一品。
 
@@ -157,7 +157,7 @@ https://memo.chezo.uno/0ecc87e6ad574defa8136a568e5fdd4a
 
 ## 夏は日が長く冬は短い
 
-{{< figure src="./IMG_0470.webp" title="Deer lake" >}}
+{{< figure src="./IMG_0470.webp" caption="Deer lake" alt="Deer lake" >}}
 
 緯度が高いけれど、夏の気温は30度いかない程度、冬も下は0度前後とカナダの中でも過ごしやすいVancouverですが、日照時間はかなり変化が激しいです。
 
@@ -165,7 +165,7 @@ https://memo.chezo.uno/0ecc87e6ad574defa8136a568e5fdd4a
 
 外に積極的に散歩に出かけるようになったり、公園や山に子供と一緒にハイキングをするようになったりと、今までとは違うことをいろいろチャレンジして楽しいです。そして、今になって夏の大切さをかみしめています。
 
-{{< figure src="./IMG_9697.webp" title="Light house park" >}}
+{{< figure src="./IMG_9697.webp" caption="Light house park" alt="Light house park" >}}
 
 とはいえ、今年は夏の40度近くまであがるheat waveや、先月にBC州内陸部で起こった洪水など、今までとは違うことがいろいろと起こっているのを感じます。
 
