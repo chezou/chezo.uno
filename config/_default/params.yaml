@@ -34,7 +34,7 @@ author:
     - linkedin: https://www.linkedin.com/in/aki-ariga/
 
 header:
-  layout: fixed-fill-blur
+  layout: basic  # Blowfish default: in the page column, scrolls with the page
 
 footer:
   showMenu: true
@@ -48,7 +48,8 @@ footer:
 # block mixes /blog and /post. /ja/ reuses the same partial
 # (layouts/ja/list.html).
 homepage:
-  layout: profile
+  layout: background
+  homepageImage: media/top_cover.webp
   showRecent: false
 
 article:

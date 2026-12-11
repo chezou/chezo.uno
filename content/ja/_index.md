@@ -1,8 +1,8 @@
 ---
-# 日本語トップページ（/ja/）。layouts/ja/list.html で Blowfish 標準の
-# プロフィールレイアウトを使います。英語版は content/_index.md。
+# 日本語トップページ（/ja/）。layouts/ja/list.html で / と同じ Blowfish の
+# ホームレイアウトを使います。英語版は content/_index.md。
 # content_lang は hugo.yaml の cascade で ja になります。
-title: "日本語トップ"
+title: "有賀康顕"
 date: 2026-12-11
 description: "有賀康顕のプロフィールと日本語ブログ"
 outputs:
