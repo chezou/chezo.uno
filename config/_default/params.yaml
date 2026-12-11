@@ -68,7 +68,7 @@ article:
   seriesOpened: false
   showHeadingAnchors: true
   showPagination: true
-  invertPagination: true
+  invertPagination: false
   showReadingTime: true
   showTableOfContents: true
   showRelatedContent: true
