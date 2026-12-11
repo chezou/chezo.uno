@@ -1,8 +1,6 @@
 ---
 title: 仕事ではじめる機械学習
 summary: null
-authors:
-  - aki
 tags:
   - machine learning
   - mlops

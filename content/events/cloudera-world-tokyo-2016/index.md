@@ -1,7 +1,6 @@
 ---
 title: 大規模データに対するデータサイエンスの進め方
 summary: null
-authors: []
 tags: []
 featured: false
 date: 2016-11-08T17:33:51+09:00

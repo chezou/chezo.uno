@@ -12,8 +12,7 @@ cascade:
     target:
       path: "{/post/**,/blog/**}"
       kind: page
-  # Books and talks: no author box (they keep `authors` for the
-  # /author/... taxonomy pages).
+  # Books and talks: no author box.
   - showAuthor: false
     target:
       path: "{/publication/**,/events/**}"
@@ -97,11 +96,6 @@ outputs:
   term:
     - HTML
     - RSS
-
-imaging:
-  resampleFilter: lanczos
-  quality: 90
-  anchor: Center
 
 # Same taxonomies and permalinks as under Hugo Blox so /tags/…, /categories/…,
 # /author/… and /publication-type/… keep their URLs.

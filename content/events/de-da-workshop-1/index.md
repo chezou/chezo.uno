@@ -1,7 +1,6 @@
 ---
 title: Cloudera Data Science WorkbenchとPySparkを使って好きなPythonライブラリを分散で使う
 summary: null
-authors: []
 tags: []
 featured: false
 date: 2017-06-02T19:30:00+09:00

@@ -1,6 +1,5 @@
 ---
 title: Tackling Review Fatigue by Document Driven Agentic Coding
-subtitle: Does agentic coding increase review productivity?
 date: 2025-09-19 21:26:00-07:00
 lastmod: 2025-09-19 21:26:00-07:00
 categories:
@@ -29,6 +28,10 @@ recommendations:
   - /blog/2026-03-29-embedding-workflow-templates-in-skills-shifting-the-llm-s-role-from-generation-to-rendering/
   - /blog/2025-05-02-ml-project-and-scrum/
 ---
+
+{{< lead >}}
+Does agentic coding increase review productivity?
+{{< /lead >}}
 
 This year, the amount of time I spend on reviews has exploded. This applies to both code and documentation. And the fatigue from this has also increased dramatically.
 

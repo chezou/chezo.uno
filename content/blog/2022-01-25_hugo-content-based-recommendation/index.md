@@ -1,6 +1,5 @@
 ---
 title: 3 configs add recommend articles into your Hugo blog by GitHub Actions
-subtitle: Leverage prelims to do content-based recommendations
 summary: ''
 authors:
   - aki
@@ -33,6 +32,9 @@ recommendations:
 featureimagecaption: Recommendation example of https://chezo.uno/blog/2017-07-24_simple-way-to-distribute-your-private-python-packages-within-your-organization-fb7af5dbd4c9/
 ---
 
+{{< lead >}}
+Leverage prelims to do content-based recommendations
+{{< /lead >}}
 
 Hugo has a feature to show keyword based related articles.
 

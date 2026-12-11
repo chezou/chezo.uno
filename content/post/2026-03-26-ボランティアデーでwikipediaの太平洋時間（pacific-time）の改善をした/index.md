@@ -2,7 +2,6 @@
 aliases:
   - /post/2026-03-26-ホランティアテーてwikipediaの太平洋時間pacific-timeの改善をした/
 title: ボランティアデーでWikipediaの太平洋時間（Pacific Time）の改善をした
-subtitle: Pacific Timeはタイムゾーンか論争
 summary: ''
 date: 2026-03-25 17:46:00-07:00
 lastmod: 2026-03-25 17:49:00-07:00
@@ -18,6 +17,10 @@ recommendations:
   - /post/2023-01-27-timeline for canadian pr/
 showHero: false
 ---
+
+{{< lead >}}
+Pacific Timeはタイムゾーンか論争
+{{< /lead >}}
 
 会社のボランティアデーというのがあるので、何がいいかなと思って色々とClaudeと話したところ、Wikipediaの[カナダ時間](https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%8A%E3%83%80%E6%99%82%E9%96%93)にBC州のタイムゾーンが「太平洋時間」に変わるという発表を受け編集したのを思い出したので、それ関連の改善をした。
 

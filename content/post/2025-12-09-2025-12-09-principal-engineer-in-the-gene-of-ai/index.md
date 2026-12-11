@@ -1,6 +1,5 @@
 ---
 title: AI時代のPrincipal Engineer
-subtitle: AIの遺電子の時代が早く来てほしい
 summary: ''
 date: 2025-12-09 22:30:00-08:00
 lastmod: ''
@@ -27,6 +26,10 @@ recommendations:
   - /post/2025-11-25-staff-engineering-path/
   - /post/2026-07-30-slop-nuki-という日本語レビューskill/
 ---
+
+{{< lead >}}
+AIの遺電子の時代が早く来てほしい
+{{< /lead >}}
 
 AmazonのPrincipal Applied ScientistのEugene Yanさんの記事に触発されたので書いてみる。
 

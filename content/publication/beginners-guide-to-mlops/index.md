@@ -1,7 +1,5 @@
 ---
 title: MLOpsの歩き方 (Beginners Guide to MLOps)
-authors:
-  - aki
 date: 2019-04-01T00:00:30+09:00
 publishDate: 2019-12-01T17:09:30+09:00
 publication_types:

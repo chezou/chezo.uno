@@ -1,6 +1,5 @@
 ---
 title: Wowchemyをv5.5.0からv5.7.0に上げた
-subtitle: そしてAlgoliaを諦めた
 summary: ''
 authors:
   - aki
@@ -28,6 +27,9 @@ recommendations:
   - /post/2022-01-25-hugo-content-based-recommendation/
 ---
 
+{{< lead >}}
+そしてAlgoliaを諦めた
+{{< /lead >}}
 
 毎年アドベントカレンダーの時期にHugoのテーマであるWowchemy (旧 Academic) のバージョンを上げています。
 

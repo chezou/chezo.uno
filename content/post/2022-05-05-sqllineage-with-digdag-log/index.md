@@ -1,6 +1,5 @@
 ---
 title: sqllineage を使って digdag のログから Treasure Data のクエリのリネージを作ってみた
-subtitle: オープンソースを使って Hive や Trino のクエリからリネージを作ろう
 date: 2022-05-05 19:58:10-07:00
 summary: ''
 draft: false
@@ -30,6 +29,10 @@ recommendations:
   - /post/2019-11-18-digdag-ci/
 featureimagecaption: sqllineage で Treasure Workflow のリネージを出してみた例
 ---
+
+{{< lead >}}
+オープンソースを使って Hive や Trino のクエリからリネージを作ろう
+{{< /lead >}}
 
 データリネージとは、DBなどでどのデータがどこから来てどこに行った、という「来歴」とも呼ばれる情報です。
 

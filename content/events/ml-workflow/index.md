@@ -1,8 +1,6 @@
 ---
 title: How do you debug/test your Workflow?
 summary: null
-authors:
-  - aki
 tags:
   - workflow
   - testing

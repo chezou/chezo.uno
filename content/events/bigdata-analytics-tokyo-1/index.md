@@ -1,7 +1,6 @@
 ---
 title: A data engineering and data science platform based on Hadoop/Spark
 summary: null
-authors: []
 tags: []
 featured: false
 date: 2017-02-07T13:20:00+09:00
