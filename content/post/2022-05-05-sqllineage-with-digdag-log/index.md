@@ -23,11 +23,11 @@ keywords:
   - python
   - レベル
   - 実行
+featureimagecaption: sqllineage で Treasure Workflow のリネージを出してみた例
 recommendations:
   - /post/2019-11-16-tdworkflow/
   - /post/2026-03-29-ワークフローテンプレートをskillに埋め込んで、llmの役割を-生成-から-レンダリング-に変えた話/
-  - /post/2019-11-18-digdag-ci/
-featureimagecaption: sqllineage で Treasure Workflow のリネージを出してみた例
+  - /post/2016-05-05-detawo-ge-suo-niji-merukotodedetahuo-yong-nomin-zhu-hua-gajin-ndahua/
 ---
 
 {{< lead >}}

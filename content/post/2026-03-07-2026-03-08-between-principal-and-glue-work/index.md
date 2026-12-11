@@ -9,7 +9,7 @@ tags:
 recommendations:
   - /post/2025-11-25-staff-engineering-path/
   - /post/2024-12-31-2024-year-in-review/
-  - /post/2025-12-09-2025-12-09-principal-engineer-in-the-gene-of-ai/
+  - /post/2026-03-31-treasure-dataを退職しました/
 ---
 
 ## **はじめに**

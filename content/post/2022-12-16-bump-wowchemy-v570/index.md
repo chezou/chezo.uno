@@ -22,9 +22,9 @@ keywords:
   - アドベントカレンダー
   - バージョン
 recommendations:
-  - /post/2022-01-14-prelims-recommend-hugo/
   - /post/2025-08-24-pages-cms/
-  - /post/2022-01-25-hugo-content-based-recommendation/
+  - /post/2022-01-14-prelims-recommend-hugo/
+  - /post/2014-12-01-wordpress-dot-comkarahatenaburogunioyin-tuyue-sisimasita/
 ---
 
 {{< lead >}}

@@ -24,7 +24,7 @@ keywords:
 recommendations:
   - /post/2018-11-14_subscription-2018/
   - /post/2026-07-30-slop-nuki-という日本語レビューskill/
-  - /post/2026-03-29-ワークフローテンプレートをskillに埋め込んで、llmの役割を-生成-から-レンダリング-に変えた話/
+  - /post/2017-07-08_mbp--thinkpad-x1-carbon-2017-------46c374167b79/
 ---
 
 

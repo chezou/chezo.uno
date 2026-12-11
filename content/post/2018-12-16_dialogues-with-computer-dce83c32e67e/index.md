@@ -19,8 +19,8 @@ keywords:
   - 連想
 recommendations:
   - /post/2025-09-19-review-fatigue/
-  - /post/2025-12-09-2025-12-09-principal-engineer-in-the-gene-of-ai/
   - /post/2014-01-24-kawasaki-dot-rb-number-006-wokai-cui-simasita-number-kwskrb/
+  - /post/2018-01-17_----------------b63a0763e904/
 ---
 
 

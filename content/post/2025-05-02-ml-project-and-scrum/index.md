@@ -25,7 +25,7 @@ keywords:
 recommendations:
   - /post/2014-08-29-detafen-xi-henoxiang-kihe-ifang-machine-learning-casual-talks-number-2wokai-cui-simasita-number-mlct/
   - /post/2018-05-17_mlse-kickoff/
-  - /post/2025-09-19-review-fatigue/
+  - /post/2018-10-19_treasure-data-------plazma-tech-talk-------3c901d92e973/
 ---
 
 {{< lead >}}

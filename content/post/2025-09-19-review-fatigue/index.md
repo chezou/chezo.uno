@@ -22,9 +22,9 @@ keywords:
   - 実装
   - pr
 recommendations:
-  - /post/2025-12-09-2025-12-09-principal-engineer-in-the-gene-of-ai/
   - /post/2019-03-29_ngekkan-lambda-note-article/
-  - /post/2026-08-04-ブログの推薦用軽量embedding-modelをbekkoに変えようとして、変えれなかった/
+  - /post/2025-12-09-2025-12-09-principal-engineer-in-the-gene-of-ai/
+  - /post/2017-01-01-fei-ying-yu-neiteibunitotutenoossnomentenansukosuto/
 ---
 
 {{< lead >}}
