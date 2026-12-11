@@ -96,9 +96,6 @@ body {
 .text-center .article-link--card {
   text-align: start;
 }
-.text-center .btn-bmc img {
-  margin-inline: auto;
-}
 
 /* Book covers on /publication/ pages: shown whole at a modest size instead
    of as a cropped hero (see the showHero cascade in hugo.yaml). */
@@ -114,8 +111,7 @@ img[src^="/publication/"].object-cover {
 }
 
 /* Blowfish's button shortcode is a padded inline link with no margin, so
-   buttons in a row touch, and one under the Buy Me a Tea image overlaps it.
-   Lay them out as boxes with a little space around. */
+   buttons in a row touch. Lay them out as boxes with a little space around. */
 .prose a[role="button"] {
   display: inline-block;
   margin: 0.25rem 0.125rem;
