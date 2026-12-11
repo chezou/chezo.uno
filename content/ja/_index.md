@@ -4,12 +4,12 @@
 # content_lang は hugo.yaml の cascade で ja になります。
 title: "Aki Ariga"
 date: 2026-12-11
-description: "Aki Ariga のプロフィールと日本語ブログ"
+description: "有賀康顕（Aki Ariga）のプロフィールと日本語ブログ"
 outputs:
   - HTML
 ---
 
-バンクーバーを拠点に、[LayerX](https://layerx.co.jp/) で Staff Software Engineer として働いています。Human-in-the-loop なシステム、機械学習プロダクトの開発、MLOps を専門にしています。機械学習と AI を使って、ビジネスと社会の両方に意味のある変化をもたらすことを目指しています。
+有賀康顕（Aki Ariga）です。バンクーバーを拠点に、[LayerX](https://layerx.co.jp/) で Staff Software Engineer として働いています。Human-in-the-loop なシステム、機械学習プロダクトの開発、MLOps を専門にしています。機械学習と AI を使って、ビジネスと社会の両方に意味のある変化をもたらすことを目指しています。
 
 ブログ記事を気に入っていただけたら、お茶をおごってもらえると嬉しいです 😉
 
