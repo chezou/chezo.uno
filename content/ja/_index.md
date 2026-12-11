@@ -4,7 +4,7 @@
 # content_lang は hugo.yaml の cascade で ja になります。
 title: "Aki Ariga"
 date: 2026-12-11
-description: "有賀康顕のプロフィールと日本語ブログ"
+description: "Aki Ariga のプロフィールと日本語ブログ"
 outputs:
   - HTML
 ---
