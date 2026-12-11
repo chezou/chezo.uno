@@ -96,7 +96,7 @@ body {
 .text-center .article-link--card {
   text-align: start;
 }
-.btn-bmc img {
+.text-center .btn-bmc img {
   margin-inline: auto;
 }
 
@@ -111,4 +111,12 @@ img.book-cover {
    thumbnail box instead of cropping it. */
 img[src^="/publication/"].object-cover {
   object-fit: contain;
+}
+
+/* Blowfish's button shortcode is a padded inline link with no margin, so
+   buttons in a row touch, and one under the Buy Me a Tea image overlaps it.
+   Lay them out as boxes with a little space around. */
+.prose a[role="button"] {
+  display: inline-block;
+  margin: 0.25rem 0.125rem;
 }
