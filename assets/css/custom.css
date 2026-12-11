@@ -8,15 +8,14 @@ body {
 
 /* Japanese pages (<html lang="ja">): Blowfish's font stack is Latin-only, so
    the Japanese faces go after its Latin ones, for headings and body alike.
-   Latin text keeps the system UI font; Japanese text gets Noto Sans JP (loaded
-   in extend-head-uncached.html) so it looks the same on every OS, with system
-   gothics behind it for the swap period and for anyone blocking Google Fonts.
-   Yu Gothic sits behind BIZ UDPGothic because its Regular weight renders too
-   thin in Chrome and Edge at body size. Move "Noto Sans JP" behind the system
-   faces to download nothing and use each OS's own gothic instead. */
+   System fonts only, so nothing is downloaded (Noto Sans JP from Google
+   Fonts took the mobile PageSpeed score from 100 to 73). Hiragino on Apple
+   devices; on Windows BIZ UDPGothic ahead of Yu Gothic, whose Regular weight
+   renders too thin in Chrome and Edge at body size; Noto Sans CJK on Android
+   and Linux. */
 :root:lang(ja) {
   --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
-    "Helvetica Neue", Arial, "Noto Sans JP", "Hiragino Sans",
+    "Helvetica Neue", Arial, "Hiragino Sans",
     "Hiragino Kaku Gothic ProN", "BIZ UDPGothic", "Yu Gothic Medium",
     "Yu Gothic", Meiryo, "Noto Sans CJK JP", sans-serif, "Apple Color Emoji",
     "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
