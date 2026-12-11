@@ -60,16 +60,6 @@ body {
   width: 180px;
 }
 
-/* Inline table of contents ({{< toc >}} shortcode). */
-.toc-inline ul {
-  list-style: none;
-  padding-left: 1rem;
-  margin: 0.25rem 0;
-}
-.toc-inline > nav > ul {
-  padding-left: 0;
-}
-
 /* Landing pages (/ and /ja/) use Blowfish's stock home layout, which puts
    the page body in a centred, prose-width column. The `list` shortcodes in
    that body hold card grids, so let the column span the full width, keep the

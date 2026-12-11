@@ -31,9 +31,6 @@ recommendations:
   - /post/2026-03-29-ワークフローテンプレートをskillに埋め込んで、llmの役割を-生成-から-レンダリング-に変えた話/
 ---
 
-
-{{< toc >}}
-
 この記事は、[Arm Treasure Data Advent Calendar 2019](https://adventar.org/calendars/3932)の24日目です。
 
 今年の夏に新しくTreasure Dataで使えるようになったPython Custom Scriptingですが、

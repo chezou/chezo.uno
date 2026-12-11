@@ -30,8 +30,6 @@ recommendations:
 featureimagecaption: 仕事ではじめる機械学習 第2版 表紙
 ---
 
-{{< toc >}}
-
 4/23に「仕事ではじめる機械学習 第2版」を[tokoroten](https://twitter.com/torkoroten)さんと[hagino3000](https://twitter.com/hagino3000)さんとともに出版しました。
 電子版は、Kindleでは購入できない [^2] のでぜひ[オライリー・ジャパンのサイト](https://www.oreilly.co.jp/books/9784873119472/)からDRMフリーのPDF、EPUBをご購入ください。
 
