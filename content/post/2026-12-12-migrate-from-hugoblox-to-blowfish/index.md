@@ -15,6 +15,10 @@ featureimagecaption: '[Photo by Magda Ehlers on Pexels](https://www.pexels.com/j
 alt: Blowfish
 showHero: true
 heroStyle: ''
+recommendations:
+  - /post/2025-08-24-pages-cms/
+  - /post/2026-03-19-pages-cmsからsveltia-cmsに移行した/
+  - /post/2022-12-16-bump-wowchemy-v570/
 ---
 
 このサイトで使っているHugoのテーマにHugoBlox（旧Wowchemy、Hugo Academic）を長年使っていたのだが、今年の5月から作者がGitHub上で消息が途絶えたように見えるため、一念発起して[Blowfish](https://blowfish.page/)という別のテーマへ移行した。

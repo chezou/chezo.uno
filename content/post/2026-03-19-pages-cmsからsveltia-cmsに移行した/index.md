@@ -10,11 +10,11 @@ tags:
   - blog
 draft: false
 featured: true
+alt: Warning notification of GitHub issue on Sveltia CMS
 recommendations:
   - /post/2025-08-24-pages-cms/
+  - /post/2026-12-12-migrate-from-hugoblox-to-blowfish/
   - /post/2011-03-03-dropboxgahtmlgong-kai-wojian-dan-nisuru-at-acappella-eventguan-lian-matomesaitozuo-cheng-sitemita/
-  - /post/2014-12-01-wordpress-dot-comkarahatenaburogunioyin-tuyue-sisimasita/
-alt: Warning notification of GitHub issue on Sveltia CMS
 ---
 
 去年の夏に[Pages CMSを導入した](https://chezo.uno/post/2025-08-24-pages-cms/)のだけど、色々と気になる点が出てきたのでSveltia CMSに移行した。

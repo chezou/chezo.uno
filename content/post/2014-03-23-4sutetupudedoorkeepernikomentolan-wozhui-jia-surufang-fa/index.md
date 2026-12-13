@@ -24,7 +24,7 @@ keywords:
 recommendations:
   - /post/2011-03-03-dropboxgahtmlgong-kai-wojian-dan-nisuru-at-acappella-eventguan-lian-matomesaitozuo-cheng-sitemita/
   - /post/2022-01-14-prelims-recommend-hugo/
-  - /post/2015-04-26-number-juliatokyo-de-number-juliawakaran-toiuza-narepozitoriwoli-tetahua-wositara-julia-dot-tokyo-gadekiteta/
+  - /post/2026-12-12-migrate-from-hugoblox-to-blowfish/
 ---
 
 

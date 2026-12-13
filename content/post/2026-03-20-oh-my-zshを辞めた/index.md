@@ -10,8 +10,8 @@ draft: false
 featured: false
 recommendations:
   - /post/2017-01-01-fei-ying-yu-neiteibunitotutenoossnomentenansukosuto/
+  - /post/2026-12-12-migrate-from-hugoblox-to-blowfish/
   - /post/2026-07-30-slop-nuki-という日本語レビューskill/
-  - /post/2015-11-08-tinysegmenter-dot-jlwogotobi-jiao-sitefu-ketatosi-tutararuo-zhe-gazui-shi-hua-sitekureta/
 ---
 
 OMZは特に何も考えなくても楽に設定できたので使い続けていたが、GH Copilotなどでshell起動が重いと怒られるようになっていたところ、joker1007さんのこんな投稿を見かけた。

@@ -17,8 +17,8 @@ keywords:
   - 設定ファイル
 recommendations:
   - /post/2026-03-19-pages-cmsからsveltia-cmsに移行した/
+  - /post/2026-12-12-migrate-from-hugoblox-to-blowfish/
   - /post/2022-01-14-prelims-recommend-hugo/
-  - /post/2022-01-25-hugo-content-based-recommendation/
 ---
 
 以前からiPadなどのモバイル端末でHugoの記事を書く方法を模索していたのだけど、そんななかでmehoriさんのこの記事を知ったのでPages CMSを試してみた。

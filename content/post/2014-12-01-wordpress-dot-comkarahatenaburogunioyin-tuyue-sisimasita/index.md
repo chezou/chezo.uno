@@ -24,7 +24,7 @@ keywords:
 recommendations:
   - /post/2014-12-24-juliadeword-countsiteqi-duitakoto-number-juliaac/
   - /post/2015-09-23-mecab-dot-jlwojulia-v0-dot-4-0-rc2nidui-ying-sita/
-  - /post/2014-07-05-number-juliatokyo-01de-julia100ben-notuku-wofa-biao-sitekimasita/
+  - /post/2026-12-12-migrate-from-hugoblox-to-blowfish/
 ---
 
 
