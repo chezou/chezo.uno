@@ -116,3 +116,14 @@ img[src^="/publication/"].object-cover {
   display: inline-block;
   margin: 0.25rem 0.125rem;
 }
+
+/* Post hero (heroStyle: big): Blowfish stretches the image across the whole
+   page and caps it at half the viewport height with object-fit: cover, so on
+   a desktop a 3:2 photo is cropped to a wide strip. Keep it to the width of
+   the title column instead and show the whole image. */
+figure:has(> img.single_hero_round) {
+  max-width: 65ch;
+}
+img.single_hero_round {
+  max-height: 80vh;
+}
