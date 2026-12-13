@@ -16,8 +16,8 @@ keywords:
   - 設定
   - 設定ファイル
 recommendations:
-  - /post/2026-03-19-pages-cmsからsveltia-cmsに移行した/
   - /post/2026-12-12-migrate-from-hugoblox-to-blowfish/
+  - /post/2026-03-19-pages-cmsからsveltia-cmsに移行した/
   - /post/2022-01-14-prelims-recommend-hugo/
 ---
 
