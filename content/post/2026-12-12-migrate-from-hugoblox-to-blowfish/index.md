@@ -3,8 +3,7 @@ title: HugoBloxからBlowfishにテーマを変えた
 summary: ''
 date: 2026-12-12 20:04:00-07:00
 lastmod: ''
-categories:
-  - blog
+categories: []
 tags:
   - blog
 aliases: []
