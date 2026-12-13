@@ -27,6 +27,7 @@ HugoBloxはモジュール名はコロコロ変わるし、braking changeが1,2�
 とはいっても、作業はiPadからClaude Codeにおまかせしたので、いくつかの罠を除いて大きな問題はなかった。
 
 - 日本語フォントがデフォルトで指定されていないので、CSSで指定した [https://github.com/chezou/chezo.uno/pull/170](https://github.com/chezou/chezo.uno/pull/170)
+    - Google Fontsを使うと、PageSpeed Insightsで73くらいまで落ちたのでNoto Sans JPを辞めた
 - 活動がアクティブなため、今年の中頃でメジャーバージョンアップしていたのをClaudeが見逃して、マイグレーションを追加でする羽目になった（今は3系）
 - Sveltia CMSのメジャーバージョンアップで設定が非互換になったのをついでに直した [https://github.com/chezou/chezo.uno/pull/163](https://github.com/chezou/chezo.uno/pull/163)
     - 言語ごとのslugの長さを調整していたのだが、それができなくなったのが困った
