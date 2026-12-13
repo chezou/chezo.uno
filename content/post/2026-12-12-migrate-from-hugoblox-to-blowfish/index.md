@@ -13,7 +13,7 @@ featureimage: pexels-magda-ehlers-12788237.jpg
 featureimagecaption: '[Photo by Magda Ehlers on Pexels](https://www.pexels.com/ja-jp/photo/12788237/)'
 alt: Blowfish
 showHero: true
-heroStyle: ''
+heroStyle: background
 recommendations:
   - /post/2025-08-24-pages-cms/
   - /post/2026-03-19-pages-cmsからsveltia-cmsに移行した/
