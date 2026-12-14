@@ -23,8 +23,8 @@ keywords:
   - setup
 recommendations:
   - /post/2009-10-26-nas-navigator2gae-sawosuru-at-windows7-64bit/
+  - /post/2026-12-13-self-hosted/
   - /post/2009-10-25-macdui-ying-siteinainasnopurintosabaji-neng-woshi-uniha/
-  - /post/2019-11-16-notion-cloudflare-sub domain/
 ---
 
 

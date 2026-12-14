@@ -14,6 +14,10 @@ featureimagecaption: '[Photo by Maarten Ceulemans on Pexels](https://www.pexels.
 alt: ''
 showHero: true
 heroStyle: big
+recommendations:
+  - /post/2017-08-26_python------------------dc8d8f2fe989/
+  - /post/2009-11-11-nas-navigator2wowindows7-64bit-dedong-kasufang-fa/
+  - /post/2013-06-29-kawasaki-dot-rb-number-001-di-1hui-mitoatupuwokai-cui-simasita-number-kwskrb/
 ---
 
 今年、ひょんなことからRaspberry Pi 5を手に入れたこともあり、自宅内のNASに加えて色々とPi 5でhostし始めたのが案外良いので備忘録も兼ねて今入れているものを書き連ねようと思う。
