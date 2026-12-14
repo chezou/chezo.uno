@@ -74,3 +74,4 @@ Open WebUIにはskillを共有したりMCP toolも設定しておけるので、
 - [AdGuard Home](https://adguard.com/en/adguard-home/overview.html): コンプレックス広告がアプリに出てくるのに嫌気がさして導入した
 - [Homebridge](https://homebridge.io/): IoT製品のモニタリング。Apple Homeで色々と見たり操作してりできるように
 - [Cockpit](https://cockpit-project.org/): Raspberry Pi上のapt管理のパッケージの更新や、Docker image更新なんかに使っている
+- [AirConnect](https://github.com/philippe44/AirConnect/): CastしかできないGoogleデバイスにAirplayで飛ばすため
