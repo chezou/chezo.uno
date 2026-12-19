@@ -18,8 +18,8 @@ cascade in `config/_default/hugo.yaml`.
 
 ## Build
 
-Requires Hugo **extended** within Blowfish's supported range (0.168.0–0.171.0
-for Blowfish v3.12.0) and Go (for Hugo modules).
+Requires Hugo **extended** within Blowfish's supported range (0.169.0–0.172.3
+for Blowfish v3.13.0) and Go (for Hugo modules).
 
 When bumping Hugo, change `mise.toml` and both `HUGO_VERSION` entries in
 `wrangler.toml` together. Cloudflare Pages reads its build variables from
