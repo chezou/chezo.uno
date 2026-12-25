@@ -3,6 +3,6 @@
 # mise.toml inside this range when bumping either side.
 hugoVersion:
   extended: true
-  min: "0.169.0"
+  min: "0.170.0"
 imports:
   - path: github.com/nunocoracao/blowfish/v3
