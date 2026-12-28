@@ -7,17 +7,11 @@ body {
 }
 
 /* Japanese pages: break lines between phrases instead of mid-word
-   (Chrome/Edge 119+; other browsers keep their usual breaking). Blowfish
-   gives links the deprecated `word-break: break-word`, which equals
-   `word-break: normal` and would cancel this inside links, so links get
-   auto-phrase back with `overflow-wrap: anywhere` keeping long URLs from
-   overflowing. */
+   (Chrome/Edge 119+; other browsers keep their usual breaking). `:lang(ja)`
+   matches links too and outranks Blowfish's `a { word-break: break-word }`,
+   so links get it as well. */
 :lang(ja) {
   word-break: auto-phrase;
-}
-:lang(ja) a {
-  word-break: auto-phrase;
-  overflow-wrap: anywhere;
 }
 
 /* Japanese pages (<html lang="ja">): Blowfish's font stack is Latin-only, so
