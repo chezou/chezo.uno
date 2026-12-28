@@ -6,6 +6,20 @@ body {
   line-break: strict;
 }
 
+/* Japanese pages: break lines between phrases instead of mid-word
+   (Chrome/Edge 119+; other browsers keep their usual breaking). Blowfish
+   gives links the deprecated `word-break: break-word`, which equals
+   `word-break: normal` and would cancel this inside links, so links get
+   auto-phrase back with `overflow-wrap: anywhere` keeping long URLs from
+   overflowing. */
+:lang(ja) {
+  word-break: auto-phrase;
+}
+:lang(ja) a {
+  word-break: auto-phrase;
+  overflow-wrap: anywhere;
+}
+
 /* Japanese pages (<html lang="ja">): Blowfish's font stack is Latin-only, so
    the Japanese faces go after its Latin ones, for headings and body alike.
    System fonts only, so nothing is downloaded (Noto Sans JP from Google
