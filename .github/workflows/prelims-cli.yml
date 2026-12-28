@@ -30,10 +30,8 @@ jobs:
           restore-keys: hf-
 
       - name: execute prelims-cli
-        # tokenizers 1.0 dropped Tokenizer.enable_truncation(), which
-        # prelims-cli 0.0.11 still calls. Keep it below 1.0 until prelims-cli
-        # supports the new API.
-        run: uvx --python 3.13 --with 'tokenizers<1' 'prelims-cli[embedding]' --config ./scripts/config/embedding.yaml
+        # 0.1.0 is the first release that works with tokenizers 1.0.
+        run: uvx --python 3.13 'prelims-cli[embedding]>=0.1.0' --config ./scripts/config/embedding.yaml
 
       - name: commit files
         run: |
