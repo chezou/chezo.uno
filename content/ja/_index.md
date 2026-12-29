@@ -1,12 +1,15 @@
 ---
-# 日本語トップページ（/ja/）。layouts/ja/list.html で / と同じ Blowfish の
-# ホームレイアウトを使います。英語版は content/_index.md。
-# content_lang は hugo.yaml の cascade で ja になります。
+# 日本語トップページ（/ja/）。日本語サイトのホームとして、/ と同じ Blowfish の
+# ホームレイアウトを使います（config/_default/module.yaml のマウントを参照）。
+# 英語版は content/_index.md。
 title: "Aki Ariga"
 date: 2026-12-11
 description: "有賀康顕（Aki Ariga）のプロフィールと日本語ブログ"
+# Home outputs without _redirects/_headers, which only the root needs.
 outputs:
   - HTML
+  - RSS
+  - JSON
 ---
 
 有賀康顕（Aki Ariga）です。バンクーバーを拠点に、[LayerX](https://layerx.co.jp/) で Staff Software Engineer として働いています。Human-in-the-loop なシステム、機械学習プロダクトの開発、MLOps を専門にしています。機械学習と AI を使って、ビジネスと社会の両方に意味のある変化をもたらすことを目指しています。

@@ -10,12 +10,12 @@ tags:
   - canada
 draft: false
 featured: false
-recommendations:
-  - /blog/2026-08-09-what-i-learned-switching-my-blog-s-embedding-mode/
-  - /blog/2019-11-26_how-to-release-python-package-from-github-actions-d5a1d8edba6e/
-  - /blog/2026-08-09-how-to-prevent-gh-cli-from-leaving-a-plaintext-to/
 featureimagecaption: <a href="https://www.pexels.com/ja-jp/photo/4584829/">Photo by Markus Winkler on Pexels</a>
 heroStyle: basic
+recommendations:
+  - /blog/2023-01-27-timeline-for-canadian-pr/
+  - /blog/2026-08-09-what-i-learned-switching-my-blog-s-embedding-mode/
+  - /blog/2019-11-26_how-to-release-python-package-from-github-actions-d5a1d8edba6e/
 ---
 
 > [!CAUTION]+ Disclaimer 

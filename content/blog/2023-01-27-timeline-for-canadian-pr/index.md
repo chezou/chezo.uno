@@ -1,13 +1,14 @@
 ---
 authors:
   - aki
-content_lang: en
 date: 2023-01-27 16:02:00-08:00
 lastmod: 2023-01-27 21:40:00-08:00
 summary: As a note of the Canadian PR timeline
 tags:
   - canada
 title: Timeline for Canadian PR
+aliases:
+  - /post/2023-01-27-timeline-for-canadian-pr/
 keywords:
   - '2021'
   - submit
@@ -20,9 +21,9 @@ keywords:
   - '02'
   - '10'
 recommendations:
-  - /post/2021-12-18-8-months-after-relocating-vancouver/
-  - /post/2023-01-27-age++/
-  - /post/2023-12-30-2023-year-in-review/
+  - /blog/2026-04-24-tiktok-kept-letting-strangers-create-accounts-wit/
+  - /blog/2024-02-02-migrated-from-netlify-to-cloudflare-pages/
+  - /blog/2026-08-09-what-i-learned-switching-my-blog-s-embedding-mode/
 ---
 
 

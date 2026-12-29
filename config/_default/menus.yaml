@@ -3,7 +3,8 @@ main:
     pageRef: /blog
     weight: 20
   - name: Blog (Japanese)
-    pageRef: /post
+    # The Japanese blog is a page of the Japanese language, not this one.
+    url: /post/
     weight: 25
   - name: Projects
     pageRef: /projects
@@ -25,3 +26,7 @@ footer:
   - name: Categories
     pageRef: /categories
     weight: 20
+  - name: RSS
+    title: RSS feed
+    url: /index.xml
+    weight: 30

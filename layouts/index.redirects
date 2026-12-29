@@ -1,9 +1,16 @@
 {{- /* Cloudflare Pages _redirects, one line per front matter alias.
        Kept from Hugo Blox's netlify integration so old URLs answer with a
        server-side 301 instead of only the HTML meta-refresh page. */ -}}
-{{- range $page := where site.Pages ".Aliases" "!=" nil -}}
+{{- /* Every language: Japanese posts are their own Hugo language, and Hugo
+       writes their alias pages under /ja/ (.Aliases carries that prefix too),
+       so these lines, with the prefix taken off, are what keeps the old
+       /post/… URLs answering. */ -}}
+{{- range hugo.Sites }}
+{{- $prefix := .LanguagePrefix -}}
+{{- range $page := where .Pages ".Aliases" "!=" nil -}}
 {{- range $page.Aliases }}
-{{ . }} {{ $page.RelPermalink }} 301
+{{ strings.TrimPrefix $prefix . }} {{ $page.RelPermalink }} 301
+{{- end }}
 {{- end }}
 {{- end }}
 {{- /* The old per-project pages and their list now redirect: each page to
@@ -18,3 +25,27 @@
 {{- range hugo.Data.image_redirects }}
 {{ .from }} {{ .to }} 301
 {{- end }}
+{{- /* Tags and categories used only by Japanese posts moved from /tags/… and
+       /categories/… to /ja/tags/… and /ja/categories/…. Send the old URLs
+       (page, feed and the page/1 alias) there; terms English also uses keep
+       their URL and are left alone. Japanese term names go out both as
+       written and percent-encoded, as browsers send the latter. */ -}}
+{{- $en := index (where hugo.Sites "Language.Lang" "en") 0 -}}
+{{- $ja := index (where hugo.Sites "Language.Lang" "ja") 0 -}}
+{{- range $tax := slice "tags" "categories" -}}
+  {{- $enTerms := slice -}}
+  {{- /* Term pages, not .Taxonomies: a term with an _index.md under
+         content/tags/ has a page even when no English post uses it. */ -}}
+  {{- range where (where $en.Pages "Kind" "term") "Section" $tax -}}{{- $enTerms = $enTerms | append .RelPermalink -}}{{- end -}}
+  {{- range index $ja.Taxonomies $tax -}}
+    {{- $to := .Page.RelPermalink -}}
+    {{- $from := strings.TrimPrefix $ja.LanguagePrefix $to -}}
+    {{- if not (in $enTerms $from) -}}
+      {{- range uniq (slice $from (urls.Parse $from).Path) }}
+{{ . }} {{ $to }} 301
+{{ . }}index.xml {{ $to }}index.xml 301
+{{ . }}page/1/ {{ $to }} 301
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
