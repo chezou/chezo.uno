@@ -6,3 +6,29 @@ hugoVersion:
   min: "0.170.0"
 imports:
   - path: github.com/nunocoracao/blowfish/v3
+mounts:
+  # English: everything except the Japanese blog and the Japanese home page.
+  - source: content
+    target: content
+    files: ["! /post/**", "! /ja/**"]
+    sites:
+      matrix:
+        languages: [en]
+  # Japanese blog, minus the one English post that lives there.
+  - source: content/post
+    target: content/post
+    files: ["! /2023-01-27-Timeline for Canadian PR/**"]
+    sites:
+      matrix:
+        languages: [ja]
+  - source: "content/post/2023-01-27-Timeline for Canadian PR"
+    target: "content/post/2023-01-27-Timeline for Canadian PR"
+    sites:
+      matrix:
+        languages: [en]
+  # Japanese home page (/ja/).
+  - source: content/ja
+    target: content
+    sites:
+      matrix:
+        languages: [ja]

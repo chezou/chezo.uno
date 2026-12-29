@@ -1,0 +1,30 @@
+# Menus for the Japanese language (/ja/ and the posts under /post/). Same
+# entries as menus.yaml, but the English sections are not pages of this
+# language, so they are linked by url; /post, /tags and /categories are.
+main:
+  - name: Blog
+    url: /blog/
+    weight: 20
+  - name: Blog (Japanese)
+    pageRef: /post
+    weight: 25
+  - name: Projects
+    url: /projects/
+    weight: 30
+  - name: Publications
+    url: /publication/
+    weight: 40
+  - name: Talks
+    url: /events/
+    weight: 50
+  - name: CV
+    url: /aki_ariga_cv.pdf
+    weight: 70
+
+footer:
+  - name: Tags
+    pageRef: /tags
+    weight: 10
+  - name: Categories
+    pageRef: /categories
+    weight: 20

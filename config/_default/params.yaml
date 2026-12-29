@@ -45,8 +45,8 @@ footer:
 
 # Stock Blowfish profile home page. The latest-posts and books sections are
 # `list` shortcodes in content/_index.md, because the theme's own "recent"
-# block mixes /blog and /post. /ja/ reuses the same partial
-# (layouts/ja/list.html).
+# block mixes /blog and /post. /ja/ is the Japanese site's home and uses the
+# same layout.
 homepage:
   layout: background
   homepageImage: media/top_cover.webp

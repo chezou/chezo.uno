@@ -8,13 +8,14 @@ the [Blowfish](https://blowfish.page/) theme (imported as a Hugo module).
 - `content/blog/` — English posts (`/blog/...`)
 - `content/post/` — Japanese posts (`/post/...`)
 - `content/_index.md` — English landing page `/` (Blowfish stock `profile` home layout; latest posts and books are `list` shortcodes in the body)
-- `content/ja/_index.md` — Japanese landing page `/ja/` (`layouts/ja/list.html` reuses the same profile partial)
+- `content/ja/_index.md` — Japanese landing page `/ja/` (the Japanese language's home page, same layout as `/`)
 - `content/publication/`, `content/events/` — books, talks; OSS projects are listed in `data/projects.yaml` (shown on /projects/)
 - `static/admin/` — Sveltia CMS
 
-The site is a single Hugo language on purpose: English and Japanese posts are
-not translations of each other. `<html lang>` comes from the `content_lang`
-cascade in `config/_default/hugo.yaml`.
+The site has two Hugo languages, English and Japanese, but posts are not
+translations of each other. `config/_default/module.yaml` assigns
+`content/post` and `content/ja` to Japanese and the rest to English, and the
+cascade in `config/_default/hugo.yaml` keeps Japanese posts at `/post/…`.
 
 ## Build
 

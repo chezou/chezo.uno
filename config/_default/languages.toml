@@ -1,9 +1,8 @@
-# The site runs as a single Hugo language on purpose. English posts live under
-# /blog and Japanese ones under /post, and they are not translations of each
-# other, so Hugo's multilingual mode would only get in the way. The Japanese
-# landing page at /ja/ is a plain section with its own layout
-# (layouts/ja/list.html), and per-page <html lang> comes from `content_lang`
-# (see the cascade in hugo.yaml and layouts/_default/baseof.html).
+# Two Hugo languages. English posts live under /blog and Japanese ones under
+# /post; they are not translations of each other. Which content belongs to
+# which language is set by the mounts in module.yaml, and the cascade in
+# hugo.yaml keeps the Japanese posts at /post/… instead of /ja/post/…. Each
+# page gets <html lang> from its language's isoCode.
 [en]
   locale = "en-us"
   label = "English"
@@ -15,3 +14,16 @@
     isoCode = "en"
     rtl = false
     dateFormat = "2006-01-02"
+
+[ja]
+  locale = "ja-jp"
+  label = "日本語"
+  weight = 2
+  title = "Democratizing Data"
+
+  [ja.params]
+    displayName = "JA"
+    isoCode = "ja"
+    rtl = false
+    dateFormat = "2006-01-02"
+
