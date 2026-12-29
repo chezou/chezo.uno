@@ -33,6 +33,29 @@ cascade:
     target:
       path: "/post"
       kind: section
+  # Books are mounted into Japanese too, only so that /ja/ can list them. The
+  # Japanese copies are not written out and link to the English pages.
+  - url: "/publication/:contentbasename/"
+    build:
+      render: link
+    sitemap:
+      disable: true
+    target:
+      path: "/publication/**"
+      kind: page
+      sites:
+        matrix:
+          languages: [ja]
+  - url: "/publication/"
+    build:
+      render: link
+      list: never
+    target:
+      path: "/publication"
+      kind: section
+      sites:
+        matrix:
+          languages: [ja]
   # The one English post under content/post gives English a /post section too.
   # Only the Japanese one is written out; the English one keeps its link, so
   # English pages that point at /post (the menu, the home page) still resolve.

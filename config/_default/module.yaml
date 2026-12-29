@@ -26,6 +26,13 @@ mounts:
     sites:
       matrix:
         languages: [en]
+  # Books, for the 著書 list on /ja/. hugo.yaml keeps these Japanese copies
+  # from being written out: they only link to the English pages.
+  - source: content/publication
+    target: content/publication
+    sites:
+      matrix:
+        languages: [ja]
   # Japanese home page (/ja/).
   - source: content/ja
     target: content
