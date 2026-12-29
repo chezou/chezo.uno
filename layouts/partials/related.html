@@ -9,8 +9,15 @@
   taxonomy-based .Related, as the theme does upstream. */}}
 {{ if .Params.showRelatedContent | default (site.Params.article.showRelatedContent | default false) }}
   {{ $related := slice }}
-  {{ range .Params.recommendations }}
-    {{ with site.GetPage . }}{{ $related = $related | append . }}{{ end }}
+  {{- /* site.GetPage only sees this page's language, and English and
+         Japanese posts recommend each other, so look in every language. */ -}}
+  {{ range $path := .Params.recommendations }}
+    {{ $found := false }}
+    {{ range hugo.Sites }}
+      {{ if not $found }}
+        {{ with .GetPage $path }}{{ $related = $related | append . }}{{ $found = true }}{{ end }}
+      {{ end }}
+    {{ end }}
   {{ end }}
   {{ if not $related }}
     {{ $related = site.RegularPages.Related . | first (site.Params.article.relatedContentLimit | default 3) }}

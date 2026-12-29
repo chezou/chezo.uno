@@ -14,7 +14,7 @@ featured: false
 recommendations:
   - /post/2021-12-18-8-months-after-relocating-vancouver/
   - /post/2022-11-13-canada-good thing-bad things/
-  - /post/2023-01-27-timeline for canadian pr/
+  - /blog/2023-01-27-timeline-for-canadian-pr/
 showHero: false
 ---
 

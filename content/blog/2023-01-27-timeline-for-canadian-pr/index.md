@@ -7,6 +7,8 @@ summary: As a note of the Canadian PR timeline
 tags:
   - canada
 title: Timeline for Canadian PR
+aliases:
+  - /post/2023-01-27-timeline-for-canadian-pr/
 keywords:
   - '2021'
   - submit

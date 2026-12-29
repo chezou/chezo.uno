@@ -14,18 +14,12 @@ mounts:
     sites:
       matrix:
         languages: [en]
-  # Japanese blog, minus the one English post that lives there.
+  # Japanese blog.
   - source: content/post
     target: content/post
-    files: ["! /2023-01-27-Timeline for Canadian PR/**"]
     sites:
       matrix:
         languages: [ja]
-  - source: "content/post/2023-01-27-Timeline for Canadian PR"
-    target: "content/post/2023-01-27-Timeline for Canadian PR"
-    sites:
-      matrix:
-        languages: [en]
   # Books, for the 著書 list on /ja/. hugo.yaml keeps these Japanese copies
   # from being written out: they only link to the English pages.
   - source: content/publication

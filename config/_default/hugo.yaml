@@ -56,18 +56,6 @@ cascade:
       sites:
         matrix:
           languages: [ja]
-  # The one English post under content/post gives English a /post section too.
-  # Only the Japanese one is written out; the English one keeps its link, so
-  # English pages that point at /post (the menu, the home page) still resolve.
-  - build:
-      render: link
-      list: never
-    target:
-      path: "/post"
-      kind: section
-      sites:
-        matrix:
-          languages: [en]
 
 ignoreLogs:
   - shortcode-x-getremote

@@ -21,7 +21,7 @@ keywords:
 recommendations:
   - /post/2021-11-09-tax-on-publication/
   - /post/2022-01-09-vancouver-engineer-podcast/
-  - /post/2023-01-27-timeline for canadian pr/
+  - /blog/2023-01-27-timeline-for-canadian-pr/
 ---
 
 
