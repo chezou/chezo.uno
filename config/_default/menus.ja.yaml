@@ -28,3 +28,7 @@ footer:
   - name: Categories
     pageRef: /categories
     weight: 20
+  - name: RSS
+    title: RSS フィード
+    url: /post/index.xml
+    weight: 30
