@@ -11,11 +11,11 @@ tags:
   - volunteer
 draft: false
 featured: false
+showHero: false
 recommendations:
   - /post/2021-12-18-8-months-after-relocating-vancouver/
   - /post/2022-11-13-canada-good thing-bad things/
-  - /blog/2023-01-27-timeline-for-canadian-pr/
-showHero: false
+  - /post/2026-03-19-pages-cmsからsveltia-cmsに移行した/
 ---
 
 {{< lead >}}
