@@ -1,4 +1,4 @@
-{{- /* Vendored from Blowfish v3.12.0 to take the page's own language into account.
+{{- /* Vendored from Blowfish v3.12.0 (synced with v3.16.0) to take the page's own language into account.
      Upstream reads site.Params.isoCode alone, and this site runs as a single
      Hugo language, so every page, including the 400+ Japanese posts under
      /post, would be served as `en`. The `content_lang` param comes from the
@@ -56,7 +56,7 @@
         {{ with $default.obj }}{{ $canvasURL = .RelPermalink }}{{ end }}
       {{ end }}
       {{ with $canvasURL }}
-        <div id="background-canvas" aria-hidden="true" class="pointer-events-none fixed inset-0 -z-20">
+        <div id="background-canvas" aria-hidden="true" class="pointer-events-none fixed inset-x-0 top-0 -z-20 h-lvh">
           <img
             src="{{ . }}"
             role="presentation"
