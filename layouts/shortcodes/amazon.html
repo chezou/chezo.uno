@@ -1,11 +1,25 @@
 {{- $tag := site.Params.amazonJpAffiliate }}
 {{- $asin := .Get "asin" -}}
 {{- $title := .Get "title" -}}
-<div class="border-2 rounded-lg amazon-widget">
+{{- /* Amazon Associates requires a disclosure near the links. Show it once a
+       page, above the first widget, so posts with many widgets do not repeat
+       it. The first widget is the one whose .Ordinal (its place among the
+       page's shortcodes) matches where the first amazon call sits in the
+       source. .Page.Store cannot tell: the content is rendered more than once
+       (summary, search index, feed), so a flag set by an earlier render would
+       hide the notice on the page itself. */ -}}
+{{- $calls := findRE `\{\{[<%]\s*[^/\s>%][^\s>%]*` .Page.RawContent -}}
+{{- $first := -1 -}}
+{{- range $i, $c := $calls -}}
+  {{- if and (lt $first 0) (eq (index (findRESubmatch `\{\{[<%]\s*([\w.-]+)` $c 1) 0 1) "amazon") -}}
+    {{- $first = $i -}}
+  {{- end -}}
+{{- end -}}
+{{- if eq .Ordinal $first }}
+<p class="amazon-disclosure">Amazonのアソシエイトとして、Aki Arigaは適格販売により収入を得ています。</p>
+{{- end }}
+<div class="amazon-widget">
   <a target="_blank" href="https://www.amazon.co.jp/gp/product/{{ $asin }}/?tag={{ $tag }}"></a>
-  <div class="amazon-widget-img">
-    <img src="/media/no_image_square.webp" />
-  </div>
   <div class="amazon-widget-info">
     <span class="amazon-widget-title">
       {{ $title }}

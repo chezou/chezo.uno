@@ -36,29 +36,37 @@ body {
 }
 
 /* Amazon product card ({{< amazon >}} shortcode). */
+/* Associate disclosure above the first widget: small like the widget's
+   "via" line, but darker so it still reads as a notice. */
+.amazon-disclosure {
+  margin: 2rem 0 -1rem;
+  font-size: 14px;
+  color: rgb(var(--color-neutral-600));
+}
+.dark .amazon-disclosure {
+  color: rgb(var(--color-neutral-400));
+}
+/* A small card: the product name and an "amazon.co.jp" line, no image. The
+   theme's Tailwind build has no border-2 / rounded-lg, so the frame is
+   drawn here. */
 .amazon-widget {
   margin: 2rem 0;
   max-width: 480px;
   position: relative;
-  border-color: rgb(var(--color-neutral-300));
+  border: 1px solid rgb(var(--color-neutral-300));
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+.dark .amazon-widget {
+  border-color: rgb(var(--color-neutral-600));
 }
 .amazon-widget a {
   position: absolute;
   inset: 0;
   box-shadow: none;
 }
-.amazon-widget-img {
-  text-align: center;
-  border-bottom: 1px solid rgb(var(--color-neutral-300));
-}
-.amazon-widget-img img {
-  border: none;
-  margin: 0 auto;
-  max-height: 200px;
-  padding: 16px;
-}
 .amazon-widget-info {
-  padding: 5px 10px 10px 10px;
+  padding: 10px 14px;
 }
 .amazon-widget:hover .amazon-widget-info {
   background-color: rgb(var(--color-neutral-100));
