@@ -1,10 +1,9 @@
 ---
 title: Switching My Hugo Theme from HugoBlox to Blowfish
 summary: ''
-date: 2026-12-30 15:00:00-08:00
+date: 2026-12-30 16:00:00-07:00
 lastmod: ''
-categories:
-  - blog
+categories: []
 tags:
   - blog
 aliases: []
@@ -23,32 +22,32 @@ recommendations:
 
 _This is an English version of [my Japanese post](https://chezo.uno/post/2026-12-12-migrate-from-hugoblox-to-blowfish/)._
 
-This site had been running on HugoBlox (formerly Wowchemy, and Hugo Academic before that) for years. But its author seems to have gone quiet on GitHub since this May, so I finally took the plunge and moved to another theme, [Blowfish](https://blowfish.page/).
+This site ran on HugoBlox (f.k.a. Wowchemy and Hugo Academic) for years. But its author seems to have gone quiet on GitHub since May, so I finally bit the bullet and switched to another theme, [Blowfish](https://blowfish.page/).
 
-HugoBlox kept changing its module name, and a big breaking change landed every year or two. Every year-end turned into an upgrade festival, a bit like [Ise Shrine being rebuilt every 20 years](https://en.wikipedia.org/wiki/Ise_Shrine), only far more often. I was tired of it. Blowfish is actively developed and doesn't seem to come with too many extras, so I went with it.
+HugoBlox kept renaming its modules, and every year or two it dropped a big breaking change. I'd end up spending every December on upgrades, like my own little [Ise Shrine](https://en.wikipedia.org/wiki/Ise_Shrine), which gets torn down and rebuilt every 20 years. I got tired of it. Blowfish is actively developed and doesn't look too bloated, so I went with that.
 
-That said, I left the actual work to Claude Code, from my iPad, and apart from a few traps there were no major problems.
+I did the whole thing from my iPad and let Claude Code do the work. Apart from a few gotchas, it went pretty smoothly.
 
-- Blowfish doesn't specify any Japanese fonts by default, so I set them in CSS: [https://github.com/chezou/chezo.uno/pull/170](https://github.com/chezou/chezo.uno/pull/170)
-    - With Google Fonts, the PageSpeed Insights score dropped to around 73, so I gave up on Noto Sans JP
+- Blowfish doesn't set any Japanese fonts by default, so I added them in CSS: [https://github.com/chezou/chezo.uno/pull/170](https://github.com/chezou/chezo.uno/pull/170)
+    - Google Fonts dragged my PageSpeed Insights score down to around 73, so I dropped Noto Sans JP
 - Japanese line breaks: [https://github.com/chezou/chezo.uno/pull/177](https://github.com/chezou/chezo.uno/pull/177)
-    - Japanese has no spaces between words, so by default a browser can break a line in the middle of one. With `auto-phrase`, lines break between phrases instead: 自宅で ("at home") stays together rather than being split into 自 / 宅で
-    - As of December 2026, only Chrome and Edge support it. Safari on macOS has it in Technology Preview, while Safari on iOS and Firefox don't support it yet
-    - Unsupported browsers just break lines as they always have, so there's no harm in adding it
-    - I also proposed it to Blowfish itself: [https://github.com/nunocoracao/blowfish/discussions/3251](https://github.com/nunocoracao/blowfish/discussions/3251)
-- Blowfish is so active that it had a major version bump around the middle of this year. Claude missed it, so I had to do another migration on top (the site is on v3 now)
-- A major version upgrade of Sveltia CMS had made my config incompatible, so I fixed that along the way: [https://github.com/chezou/chezo.uno/pull/163](https://github.com/chezou/chezo.uno/pull/163)
-    - I had been using a different slug length for each language, and losing that was a pain
-- I added a Japanese landing page, more or less on a whim, after noticing that searching for my name in Japanese didn't bring up my own site
-- Environment variables for Cloudflare's preview environment can no longer be set from the web dashboard, so I [moved them to wrangler.toml](https://github.com/chezou/chezo.uno/pull/167/changes#diff-b1b9719b6eae4103d520f1e902420f5073b5e18a5a47aa73feed71a037557c98)
+    - Japanese doesn't put spaces between words, so browsers will happily break a line in the middle of one. With `auto-phrase`, they break between phrases instead, so 自宅で ("at home") doesn't get split into 自 / 宅で
+    - As of December 2026, only Chrome and Edge support it. Safari has it in Technology Preview on macOS, but not on iOS, and Firefox doesn't have it yet
+    - Other browsers just break lines the way they always have, so there's no downside to adding it
+    - I also suggested it to Blowfish: [https://github.com/nunocoracao/blowfish/discussions/3251](https://github.com/nunocoracao/blowfish/discussions/3251)
+- Blowfish moves fast. It had a major release around the middle of this year, and Claude missed it, so I had to do a second migration (I'm on v3 now)
+- A major Sveltia CMS update had broken my config, so I fixed that while I was at it: [https://github.com/chezou/chezo.uno/pull/163](https://github.com/chezou/chezo.uno/pull/163)
+    - I used to set a different slug length for each language, and I can't do that anymore, which is annoying
+- I added a Japanese home page, kind of on a whim, after noticing that my own site didn't come up when I searched for my name in Japanese
+- Cloudflare no longer lets you set environment variables for previews in the dashboard, so I [moved them to wrangler.toml](https://github.com/chezou/chezo.uno/pull/167/changes#diff-b1b9719b6eae4103d520f1e902420f5073b5e18a5a47aa73feed71a037557c98)
 
-I tried to stick to what Blowfish provides and keep custom partials to a minimum.
+I tried to stick with what Blowfish gives you and keep custom partials to a minimum.
 
-On the plus side, I got a mobile score of 100 on PageSpeed Insights for the first time in a long while, and the build went from about 1.5 minutes to about 1. Judging from Sveltia CMS users, a lot of people seem to build static sites with plain JavaScript these days, but I plan to stay with Hugo for a while.
+The upside: I got a 100 on mobile in PageSpeed Insights for the first time in ages, and builds went from about 1.5 minutes to about 1. A lot of Sveltia CMS users seem to be building static sites in plain JavaScript, but I'm sticking with Hugo for now.
 
 ## CSS for Japanese text
 
-Here is all the CSS I added for displaying Japanese. If you're building a site with Japanese content on Blowfish, it should be a good starting point for `assets/css/custom.css`.
+Here's all the CSS I added for Japanese. If you're running a Japanese site on Blowfish, you can drop it into `assets/css/custom.css`.
 
 ```css
 /* Keep punctuation, closing brackets and small kana off the start of a line */
