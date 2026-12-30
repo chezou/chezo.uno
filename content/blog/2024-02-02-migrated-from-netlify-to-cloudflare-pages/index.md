@@ -21,9 +21,9 @@ keywords:
   - access
   - set
 recommendations:
+  - /blog/2026-12-30-switching-from-hugoblox-to-blowfish/
   - /blog/2025-08-24-configured-pages-cms/
   - /blog/2026-03-19-migrated-from-pages-cms-to-sveltia-cms/
-  - /blog/2022-01-25_hugo-content-based-recommendation/
 ---
 
 Netlify is a great service, but it is also known as slowness in Japan. I have been using Netlify for my blog hosting for a long time, but I decided to migrate to Cloudflare Pages to improve the speed of access to my blog from Japan.

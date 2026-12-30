@@ -15,6 +15,10 @@ featureimagecaption: '[Photo by Magda Ehlers on Pexels](https://www.pexels.com/j
 alt: Blowfish
 showHero: true
 heroStyle: background
+recommendations:
+  - /blog/2025-08-24-configured-pages-cms/
+  - /blog/2024-02-02-migrated-from-netlify-to-cloudflare-pages/
+  - /blog/2026-03-19-migrated-from-pages-cms-to-sveltia-cms/
 ---
 
 _This is an English version of [my Japanese post](https://chezo.uno/post/2026-12-12-migrate-from-hugoblox-to-blowfish/)._
