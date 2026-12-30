@@ -36,6 +36,16 @@ body {
 }
 
 /* Amazon product card ({{< amazon >}} shortcode). */
+/* Associate disclosure above the first widget: small like the widget's
+   "via" line, but darker so it still reads as a notice. */
+.amazon-disclosure {
+  margin: 2rem 0 -1rem;
+  font-size: 14px;
+  color: rgb(var(--color-neutral-600));
+}
+.dark .amazon-disclosure {
+  color: rgb(var(--color-neutral-400));
+}
 .amazon-widget {
   margin: 2rem 0;
   max-width: 480px;
