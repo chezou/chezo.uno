@@ -18,11 +18,8 @@
 {{- if eq .Ordinal $first }}
 <p class="amazon-disclosure">Amazonのアソシエイトとして、Aki Arigaは適格販売により収入を得ています。</p>
 {{- end }}
-<div class="border-2 rounded-lg amazon-widget">
+<div class="amazon-widget">
   <a target="_blank" href="https://www.amazon.co.jp/gp/product/{{ $asin }}/?tag={{ $tag }}"></a>
-  <div class="amazon-widget-img">
-    <img src="/media/no_image_square.webp" />
-  </div>
   <div class="amazon-widget-info">
     <span class="amazon-widget-title">
       {{ $title }}
