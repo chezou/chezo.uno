@@ -55,7 +55,7 @@ RubyKaigiに参加するとコード書きたいという気持ちが高まっ�
 <iframe src="https://nbviewer.jupyter.org/github/chezou/tabula-py/blob/master/examples/tabula_example.ipynb" width="800" height="600"> </iframe>
 # RubyKaigiの成果と感想
 
-- rubyist.clubで[@mirakui](https://twitter.com/mirakui)さんをゲストに[収録](https://rubyist.club/10/)した
+- rubyist.clubで[@mirakui](https://twitter.com/mirakui)さんをゲストに[収録](https://rubyistclub.chezo.uno/10/)した
 - tabula-pyを作った
 - 個人的には、Julianの[MIDIをdRubyで制御する話](http://rubykaigi.org/2016/presentations/juliancheal.html)が一番おもしろかった。事前にまつださんに聞いていたからこそ辿りつけたのであった
 - daru周りは色々と頑張っているけど、visualization周りをどうするかが肝だろうなと思いながら作者と飲めたので良かった
