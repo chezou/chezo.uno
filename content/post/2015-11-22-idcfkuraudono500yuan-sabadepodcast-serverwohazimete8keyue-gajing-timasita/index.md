@@ -30,7 +30,7 @@ recommendations:
 
 どうも、最近PSYCHO-PASSを見終わってシュタインズ・ゲートを見ています。 この記事はIDCFクラウド1周年キャンペーンを応援する記事です。[^1] 
 
-Rubyistといろいろなことを話すpodcast [rubyist.club](http://rubyist.club/) をはじめて半年経ちました。 最近リリース前のドタバタでご無沙汰していますが、12月には次回の配信をできると思います。
+Rubyistといろいろなことを話すpodcast [rubyist.club](https://rubyistclub.chezo.uno/) をはじめて半年経ちました。 最近リリース前のドタバタでご無沙汰していますが、12月には次回の配信をできると思います。
 
 IDCFクラウドは、 [@bash0C7](https://twitter.com/bash0C7) さんが使ってますよー、というのをいつかのお友達紹介キャンペ言っていて知りました。おかげさまで、そこからクーポンを使ってしのいでいます :)
 

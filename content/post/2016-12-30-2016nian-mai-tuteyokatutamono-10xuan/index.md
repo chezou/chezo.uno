@@ -176,7 +176,7 @@ PCを使っている場合、距離としては近いので全体を一目でき
 
 rebuildのmiyagawaさんがオススメしていたので買いました。これとiOS端末を持っていくことで、どこでもPodcastの収録や映像の録画ができるようになりました。特にRubyKaigiでmirakuiさんとの収録をできたのはMV88のおかげです。
 
-<iframe src="//hatenablog-parts.com/embed?url=https%3A%2F%2Frubyist.club%2F10%2F" title="10: Go your way (mirakui) - rubyist.club" class="embed-card embed-webcard" scrolling="no" frameborder="0" style="display: block; width: 100%; height: 155px; max-width: 500px; margin: 10px 0px;"></iframe><cite class="hatena-citation"><a href="https://rubyist.club/10/">rubyist.club</a></cite>
+<iframe src="//hatenablog-parts.com/embed?url=https%3A%2F%2Frubyistclub.chezo.uno%2F10%2F" title="10: Go your way (mirakui) - rubyist.club" class="embed-card embed-webcard" scrolling="no" frameborder="0" style="display: block; width: 100%; height: 155px; max-width: 500px; margin: 10px 0px;"></iframe><cite class="hatena-citation"><a href="https://rubyistclub.chezo.uno/10/">rubyist.club</a></cite>
 
 # deuter グラント
 
