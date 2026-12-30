@@ -11,11 +11,11 @@ tags:
   - blog
 draft: false
 featured: true
+alt: Warning notification of GitHub issue on Sveltia CMS
 recommendations:
   - /blog/2025-08-24-configured-pages-cms/
+  - /blog/2026-12-30-switching-from-hugoblox-to-blowfish/
   - /blog/2024-02-02-migrated-from-netlify-to-cloudflare-pages/
-  - /blog/2022-01-25_hugo-content-based-recommendation/
-alt: Warning notification of GitHub issue on Sveltia CMS
 ---
 
 I [introduced Pages CMS last summer](https://chezo.uno/blog/2025-08-24-configured-pages-cms/), but after encountering several concerns, I migrated to Sveltia CMS.

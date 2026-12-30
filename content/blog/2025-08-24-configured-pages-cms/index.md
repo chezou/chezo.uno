@@ -16,9 +16,9 @@ keywords:
   - things
   - settings
 recommendations:
+  - /blog/2026-12-30-switching-from-hugoblox-to-blowfish/
   - /blog/2026-03-19-migrated-from-pages-cms-to-sveltia-cms/
   - /blog/2024-02-02-migrated-from-netlify-to-cloudflare-pages/
-  - /blog/2022-01-25_hugo-content-based-recommendation/
 ---
 
 I had been looking for a way to write Hugo articles on mobile devices like my iPad, and that's when I came across this article by mehori and decided to try Pages CMS.
