@@ -11,11 +11,11 @@ categories:
 tags: []
 draft: false
 featured: false
+featureimagecaption: モントリオール・ノートルダム聖堂の中
 recommendations:
   - /post/2021-12-15-relocated-to-vancouver/
+  - /post/2026-12-30-2026-year-in-review/
   - /post/2021-12-18-8-months-after-relocating-vancouver/
-  - /post/2022-11-13-canada-good thing-bad things/
-featureimagecaption: モントリオール・ノートルダム聖堂の中
 ---
 
 3月の上旬にworkationとして友人を訪ねがてらMontréalとOttawaに数日行ってきた。
