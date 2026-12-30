@@ -32,9 +32,7 @@ I did the whole thing from my iPad and let Claude Code do the work. Apart from a
     - Google Fonts dragged my PageSpeed Insights score down to around 73, so I dropped Noto Sans JP
 - Japanese line breaks: [https://github.com/chezou/chezo.uno/pull/177](https://github.com/chezou/chezo.uno/pull/177)
     - Japanese doesn't put spaces between words, so browsers will happily break a line in the middle of one. With `auto-phrase`, they break between phrases instead, so 自宅で ("at home") doesn't get split into 自 / 宅で
-    - As of December 2026, only Chrome and Edge support it. Safari has it in Technology Preview on macOS, but not on iOS, and Firefox doesn't have it yet
-    - Other browsers just break lines the way they always have, so there's no downside to adding it
-    - I also suggested it to Blowfish: [https://github.com/nunocoracao/blowfish/discussions/3251](https://github.com/nunocoracao/blowfish/discussions/3251)
+    - It only works in Chrome and Edge for now, but it's harmless elsewhere, so I also suggested it to Blowfish: [https://github.com/nunocoracao/blowfish/discussions/3251](https://github.com/nunocoracao/blowfish/discussions/3251)
 - Blowfish moves fast. It had a major release around the middle of this year, and Claude missed it, so I had to do a second migration (I'm on v3 now)
 - A major Sveltia CMS update had broken my config, so I fixed that while I was at it: [https://github.com/chezou/chezo.uno/pull/163](https://github.com/chezou/chezo.uno/pull/163)
     - I used to set a different slug length for each language, and I can't do that anymore, which is annoying
