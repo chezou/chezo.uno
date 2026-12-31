@@ -15,9 +15,9 @@ alt: 2006年のモントリオール・ノートルダム大聖堂の前の広�
 showHero: true
 heroStyle: background
 recommendations:
+  - /post/2025-12-20-2025-12-20-year-in-review/
   - /post/2024-12-31-2024-year-in-review/
   - /post/2023-12-30-2023-year-in-review/
-  - /post/2025-12-20-2025-12-20-year-in-review/
 ---
 
 ### プライベート

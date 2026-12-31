@@ -19,7 +19,7 @@ keywords:
 recommendations:
   - /post/2016-12-21-number-eigo-tosi-aruihazi-chi-tinoye-wu-wai-huo-dong-nosok-kefang/
   - /post/2017-01-25-mata-tunian-wototuta/
-  - /post/2015-06-07-ri-ben-ren-xiang-kepodcastyarunaraidcfkuraudogaliang-sasou/
+  - /post/2026-12-30-2026-year-in-review/
 ---
 
 

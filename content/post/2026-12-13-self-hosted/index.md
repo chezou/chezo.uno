@@ -16,8 +16,8 @@ showHero: true
 heroStyle: big
 recommendations:
   - /post/2009-11-11-nas-navigator2wowindows7-64bit-dedong-kasufang-fa/
+  - /post/2026-12-30-2026-year-in-review/
   - /post/2017-08-26_python------------------dc8d8f2fe989/
-  - /post/2011-03-03-dropboxgahtmlgong-kai-wojian-dan-nisuru-at-acappella-eventguan-lian-matomesaitozuo-cheng-sitemita/
 ---
 
 今年、ひょんなことからRaspberry Pi 5を手に入れたこともあり、自宅内のNASに加えて色々とPi 5でhostし始めたのが案外良いので備忘録も兼ねて今入れているものを書き連ねようと思う。
