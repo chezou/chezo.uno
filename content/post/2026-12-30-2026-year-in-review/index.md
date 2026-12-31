@@ -76,6 +76,22 @@ prelims-cliというMarkdownのfrontmatterに関連記事を埋め込むCLIを�
 
 {{< amazon asin="B0GTV33JWJ" title="ローワライ（１） (ヤングマガジンコミックス)" >}}
 
+### 買ってよかったもの
+
+[NASとRaspberry Pi 5で色々とホストする](https://chezo.uno/post/2026-12-13-self-hosted/)ようになって、NAS上にあるコンテンツを色々と活用するようになった年だった。その中でも、過去にリッピングした音楽を[re:Tone](https://retone.iidapiano.store/)で聞くというのは非常に良かったのだが、ずっと放置していたFiio BTR7のバッテリーがヘタって10分くらいしか聴けなくなってしまったので、代わりにMoondrop Dawn Pro 2というUSBヘッドホンアンプを買った。
+
+{{< amazon asin="B0GFD3CV9N" title="Moondrop Dawn Pro 2" >}}
+
+こいつはバランス接続したほうがいい音をするので、$1 でAliExpressで買ったKzのイヤホンやHD-650を使っていたのだが、ロックに合うイヤホンないかなと思って探していたらKiwiのCadenza IIが良さそうということでこれも買ってみた。なかなか良い。
+
+{{< amazon asin="B0H4R1SYBG" title="Kiwi Ears Cadenza II" >}}
+
+あとは、ネットワーク周りもプロバイダーをTelusの3Gbpsプランに変えたので一新した。もともとは、Deco X60を使っていたのだが、2021年に購入後一度もファームアップされず、昨今の情勢を考えると流石に不安だなと思いASUSのRT-BE92UとRT-BE58Uを買った。
+
+{{< amazon asin="B0DM8PTZS1" title="ASUS RT-BE92U" >}}
+
+そこそこの値段で速度も出て安定もしており大満足である。ついでに、SynologyのNASにUgreenの2.5Gb USB Ether adapterもつけたらまずまずの速度になったので良かった。家の構造上、残念ながらMoCAを使って同軸ケーブルを経由しなければならず、2.3Gbps上り下り出るようになったので費用対効果は良かった。
+
 ### 来年に向けて
 
 上でも書いた通り、体調が微妙なのが続いているので、体力つけて元気にスノーボードが滑れるようになりたい。次のシーズンこそWhistler Blackcombにスノボで挑戦できるようになりたいところ。
